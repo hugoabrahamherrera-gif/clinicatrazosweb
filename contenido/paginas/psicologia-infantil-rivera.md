@@ -43,7 +43,7 @@ Cuando atendemos a niños y adolescentes, madres y padres son parte central del 
 
 ## Modalidad
 
-Atendemos a niños, adolescentes y adultos, de forma **presencial en Rivera** y también **online en modalidad particular**, lo que puede facilitar el seguimiento de algunos procesos. Clínica Trazos está **en proceso de habilitación ante BPS** para atender psicología con Ayudas Extraordinarias; mientras tanto, podés empezar en forma particular. Consultá los demás convenios en la página de [convenios](/convenios/).
+Atendemos a niños, adolescentes y adultos, de forma **presencial en Rivera** y también **online en modalidad particular**, lo que puede facilitar el seguimiento de algunos procesos. En Clínica Trazos atendemos psicología **por BPS** con Ayudas Extraordinarias, y también en forma particular. Consultá los demás convenios en la página de [convenios](/convenios/).
 
 ## Preguntas frecuentes
 

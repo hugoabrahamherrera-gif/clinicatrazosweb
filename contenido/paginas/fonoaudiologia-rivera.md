@@ -45,7 +45,7 @@ Lo que pasa en casa es clave. Damos a la familia estrategias simples para estimu
 
 ## Fonoaudiología, BPS y otros convenios
 
-La fonoaudiología es uno de los tratamientos que se pueden cubrir con las Ayudas Extraordinarias de BPS, si la persona cumple los requisitos del organismo. Clínica Trazos está **en proceso de habilitación ante BPS** para atender con AYEX. También atendemos en forma particular y con otros convenios. Te lo explicamos en la página de [convenios](/convenios/).
+La fonoaudiología es uno de los tratamientos que se pueden cubrir con las Ayudas Extraordinarias de BPS, si la persona cumple los requisitos del organismo. En Clínica Trazos atendemos fonoaudiología **por BPS (AYEX)**, en forma particular y con otros convenios. Te lo explicamos en la página de [convenios](/convenios/).
 
 ## Preguntas frecuentes
 

@@ -1,7 +1,7 @@
 ---
 title: Ayudas Extraordinarias BPS en Rivera | Clínica Trazos
 slug: convenios
-description: Ayudas Extraordinarias de BPS (AYEX) en Rivera: qué son, quién accede y el trámite paso a paso. Convenios Tutelar Policial, Militar y particular.
+description: Ayudas Extraordinarias de BPS (AYEX) en Rivera: qué son, quién accede y el trámite paso a paso. Convenios: particular, BPS, Tutela Social Policial y Tutela Militar.
 keyword: ayudas extraordinarias BPS Rivera
 eyebrow: Convenios
 miga: Convenios y BPS
@@ -13,10 +13,10 @@ intro: Queremos que el costo no sea una barrera para empezar un tratamiento. Te 
 
 En Clínica Trazos atendemos a personas de Rivera y la zona con estas modalidades:
 
-- **Ayudas Extraordinarias de BPS (AYEX)**: en proceso de habilitación
-- **Tutelar Policial**
-- **Tutelar Militar**
 - **Particular**
+- **BPS** (Ayudas Extraordinarias, AYEX)
+- **Tutela Social Policial**
+- **Tutela Militar**
 
 Cada situación es distinta. Si no sabés qué opción corresponde en tu caso, [escribinos](/contacto/) y te orientamos.
 
@@ -36,7 +36,7 @@ Según la información oficial de BPS, pueden acceder las personas con discapaci
 
 Los requisitos y los montos los define BPS y pueden cambiar.
 
-**Clínica Trazos está en proceso de habilitación ante BPS** para atender con Ayudas Extraordinarias en psicología, psicomotricidad, fonoaudiología, psicopedagogía y maestra especializada. Cuando la habilitación esté completa, la atención por AYEX no va a tener costo adicional. Mientras tanto, podés empezar en forma particular. Antes de iniciar el trámite, revisá siempre la [información oficial de BPS sobre la Ayuda Extraordinaria](https://www.bps.gub.uy/3555/ayuda-extraordinaria.html).
+**En Clínica Trazos atendemos por Ayudas Extraordinarias de BPS** en psicología, psicomotricidad, fonoaudiología, psicopedagogía y maestra especializada, sin costo adicional. Antes de iniciar el trámite, revisá siempre la [información oficial de BPS sobre la Ayuda Extraordinaria](https://www.bps.gub.uy/3555/ayuda-extraordinaria.html).
 
 ## Cómo es el trámite, paso a paso
 
@@ -47,15 +47,15 @@ Los requisitos y los montos los define BPS y pueden cambiar.
 5. **Comienzo del tratamiento.** Con la ayuda aprobada, coordinamos los días y horarios de las sesiones.
 6. **Renovación.** La ayuda tiene fecha de finalización. Si el tratamiento tiene que continuar, la renovación se puede pedir en los meses previos al vencimiento. Te avisamos para que no se corte.
 
-## Tutelar Policial, Tutelar Militar y particular
+## Tutela Social Policial, Tutela Militar y particular
 
-Si tu familia tiene cobertura de **Tutelar Policial** o **Tutelar Militar**, consultanos cómo coordinar el tratamiento según las condiciones de cada servicio. También podés atenderte en forma **particular**, sin convenio: en ese caso te informamos los aranceles al coordinar la consulta.
+Si tu familia tiene cobertura de **Tutela Social Policial** o **Tutela Militar**, consultanos cómo coordinar el tratamiento según las condiciones de cada servicio. También podés atenderte en forma **particular**, sin convenio: en ese caso te informamos los aranceles al coordinar la consulta.
 
 ## Preguntas frecuentes
 
 ### ¿Qué tratamientos cubre la Ayuda Extraordinaria de BPS?
 
-Cubre tratamientos en institutos de rehabilitación habilitados, como fonoaudiología, psicomotricidad o fisiatría, según lo que apruebe el equipo técnico de BPS para cada persona. En Clínica Trazos, la habilitación en trámite es para psicología, psicomotricidad, fonoaudiología, psicopedagogía y maestra especializada.
+Cubre tratamientos en institutos de rehabilitación habilitados, como fonoaudiología, psicomotricidad o fisiatría, según lo que apruebe el equipo técnico de BPS para cada persona. En Clínica Trazos atendemos por AYEX psicología, psicomotricidad, fonoaudiología, psicopedagogía y maestra especializada.
 
 ### ¿Cuánto tarda la aprobación de la AYEX?
 
@@ -67,7 +67,7 @@ Sí. BPS define una fecha de finalización y, si hace falta seguir el tratamient
 
 ### ¿La clínica cobra una diferencia sobre la AYEX?
 
-No. Cuando la habilitación esté completa, la atención por Ayudas Extraordinarias en Clínica Trazos no va a tener costo adicional.
+No. La atención por Ayudas Extraordinarias en Clínica Trazos no tiene costo adicional.
 
 ### ¿Puedo empezar en forma particular mientras sale el trámite de BPS?
 

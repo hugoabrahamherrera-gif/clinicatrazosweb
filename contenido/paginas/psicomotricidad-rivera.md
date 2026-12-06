@@ -45,7 +45,7 @@ Compartimos avances y orientaciones con la familia y, con su autorización, coor
 
 ## Psicomotricidad y Ayudas Extraordinarias de BPS
 
-La psicomotricidad es uno de los tratamientos que se pueden financiar a través de las Ayudas Extraordinarias (AYEX) de BPS, si la persona cumple las condiciones que define el organismo. Clínica Trazos está **en proceso de habilitación ante BPS** para atender con AYEX en Rivera; mientras tanto, podés empezar en forma particular. En la página de [convenios](/convenios/) te explicamos el trámite paso a paso, y si tenés dudas podés [escribirnos](/contacto/).
+La psicomotricidad es uno de los tratamientos que se pueden financiar a través de las Ayudas Extraordinarias (AYEX) de BPS, si la persona cumple las condiciones que define el organismo. En Clínica Trazos atendemos psicomotricidad **por BPS (AYEX)** en Rivera, y también en forma particular. En la página de [convenios](/convenios/) te explicamos el trámite paso a paso, y si tenés dudas podés [escribirnos](/contacto/).
 
 ## Preguntas frecuentes
 
@@ -63,4 +63,4 @@ Puede ayudar cuando las dificultades de conducta están ligadas a la regulación
 
 ### ¿Se puede hacer psicomotricidad por BPS en Rivera?
 
-Sí, si la persona es beneficiaria de las Ayudas Extraordinarias de BPS y el tratamiento se hace en un instituto habilitado. Clínica Trazos está en proceso de habilitación; consultanos y te contamos en qué etapa está y cómo orientarte con el trámite.
+Sí, si la persona es beneficiaria de las Ayudas Extraordinarias de BPS y el tratamiento se hace en un instituto habilitado. En Clínica Trazos atendemos por AYEX; consultanos y te orientamos con el trámite.

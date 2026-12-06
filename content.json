@@ -100,19 +100,19 @@
     "subtitle": "Para que el acceso al tratamiento no sea una barrera. Consultanos por tu situación puntual.",
     "items": [
       {
-        "label": "Ayudas extraordinarias de BPS (en habilitación)",
+        "label": "Particular",
         "color": "#69662C"
       },
       {
-        "label": "Particular",
+        "label": "BPS",
         "color": "#C98271"
       },
       {
-        "label": "Tutelar Policial",
+        "label": "Tutela Social Policial",
         "color": "#F09367"
       },
       {
-        "label": "Tutelar Militar",
+        "label": "Tutela Militar",
         "color": "#8A6A1F"
       }
     ]
