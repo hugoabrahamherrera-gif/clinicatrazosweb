@@ -8,7 +8,7 @@
 <meta name="description" content="Psicomotricidad, fonoaudiología, psicopedagogía, psicología y nutrición para niños, adolescentes y adultos en Rivera.">
 <link rel="canonical" href="https://hugoabrahamherrera-gif.github.io/clinicatrazosweb/servicios/">
 <meta name="robots" content="index, follow">
-<meta name="theme-color" content="#FBF9F4">
+<meta name="theme-color" content="#FBFAF7">
 <meta name="geo.region" content="UY-RV">
 <meta name="geo.placename" content="Rivera">
 
@@ -27,125 +27,235 @@
 <link rel="apple-touch-icon" href="/clinicatrazosweb/assets/apple-touch-icon.png">
 
 <link rel="preload" href="/clinicatrazosweb/assets/fuentes/poppins-400.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="/clinicatrazosweb/assets/fuentes/poppins-700.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/clinicatrazosweb/assets/fuentes/source-serif-600.woff2" as="font" type="font/woff2" crossorigin>
 <style>
   @font-face { font-family: 'Poppins'; font-weight: 400; font-style: normal; font-display: swap; src: url('/clinicatrazosweb/assets/fuentes/poppins-400.woff2') format('woff2'); }
   @font-face { font-family: 'Poppins'; font-weight: 500; font-style: normal; font-display: swap; src: url('/clinicatrazosweb/assets/fuentes/poppins-500.woff2') format('woff2'); }
   @font-face { font-family: 'Poppins'; font-weight: 600; font-style: normal; font-display: swap; src: url('/clinicatrazosweb/assets/fuentes/poppins-600.woff2') format('woff2'); }
   @font-face { font-family: 'Poppins'; font-weight: 700; font-style: normal; font-display: swap; src: url('/clinicatrazosweb/assets/fuentes/poppins-700.woff2') format('woff2'); }
-  html { scroll-padding-top: 104px; scroll-behavior: smooth; }
+  @font-face { font-family: 'Source Serif'; font-weight: 500; font-style: normal; font-display: swap; src: url('/clinicatrazosweb/assets/fuentes/source-serif-500.woff2') format('woff2'); }
+  @font-face { font-family: 'Source Serif'; font-weight: 600; font-style: normal; font-display: swap; src: url('/clinicatrazosweb/assets/fuentes/source-serif-600.woff2') format('woff2'); }
+  @font-face { font-family: 'Source Serif'; font-weight: 500; font-style: italic; font-display: swap; src: url('/clinicatrazosweb/assets/fuentes/source-serif-500-italica.woff2') format('woff2'); }
+
+  :root {
+    --papel: #FBFAF7;
+    --gris: #F3F1EB;
+    --tinta: #1F1D12;
+    --texto: #4A4736;
+    --suave: #6B6754;
+    --linea: #E6E1D3;
+    --oliva: #69662C;
+    --oliva-osc: #4F4C20;
+    --coral: #F09367;
+    --terracota: #8A5240;
+    --noche: #1A1910;
+    --serif: 'Source Serif', Georgia, 'Times New Roman', serif;
+    --sans: 'Poppins', system-ui, -apple-system, sans-serif;
+    --ancho: 1200px;
+  }
+  html { scroll-padding-top: 76px; scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
   * { box-sizing: border-box; }
-  body { margin: 0; font-family: 'Poppins', sans-serif; }
+  body { margin: 0; font-family: var(--sans); background: var(--papel); color: var(--tinta); -webkit-font-smoothing: antialiased; }
   h1, h2, h3 { text-wrap: balance; }
-  a { color: #69662C; text-decoration: none; }
+  h1, h2 { font-family: var(--serif); font-weight: 600 !important; letter-spacing: -0.015em; }
+  a { color: var(--oliva); text-decoration: none; }
   img { max-width: 100%; }
+  .contenedor { max-width: var(--ancho); margin: 0 auto; padding-left: 32px; padding-right: 32px; }
 
-  .text-link { font-size: 15px; font-weight: 500; color: #2E2B15; }
-  .text-link:hover { color: #4F4C20; }
-
-  .site-header { position: sticky; top: 0; z-index: 90; width: 100%; background: #FFFFFF; border-bottom: 1px solid #EDE7D8; }
-  .header-inner { max-width: 1200px; margin: 0 auto; padding: 10px 32px; display: flex; align-items: center; justify-content: space-between; gap: 24px; }
-  .header-logo { display: flex; align-items: center; gap: 12px; }
-  .header-logo img { height: 56px; width: 57px; flex-shrink: 0; }
-  .header-nav { display: flex; gap: 32px; align-items: center; }
-  .header-cta { background: #69662C; color: #FFFFFF; padding: 12px 24px; border-radius: 999px; font-size: 14px; font-weight: 600; flex-shrink: 0; }
-  .menu-btn { display: none; background: none; border: 1.5px solid #69662C; border-radius: 12px; width: 46px; height: 46px; padding: 0; color: #2E2B15; cursor: pointer; align-items: center; justify-content: center; }
-  .menu-btn:focus-visible { outline: 2px solid #69662C; outline-offset: 2px; }
+  /* Cabecera fina y translúcida */
+  .site-header { position: sticky; top: 0; z-index: 90; width: 100%; background: rgba(251,250,247,0.82); -webkit-backdrop-filter: saturate(180%) blur(18px); backdrop-filter: saturate(180%) blur(18px); border-bottom: 1px solid rgba(31,29,18,0.08); }
+  .header-inner { max-width: var(--ancho); margin: 0 auto; padding: 0 32px; height: 64px; display: flex; align-items: center; justify-content: space-between; gap: 24px; }
+  .header-logo { display: flex; align-items: center; gap: 10px; color: var(--tinta); }
+  .header-logo img { height: 38px; width: 39px; flex-shrink: 0; }
+  .header-logo span { font-size: 16px; font-weight: 600; letter-spacing: 0.01em; }
+  .header-nav { display: flex; gap: 30px; align-items: center; }
+  .text-link { font-size: 14px; font-weight: 400; color: var(--tinta); opacity: 0.86; transition: opacity .2s ease; }
+  .text-link:hover { opacity: 1; color: var(--tinta); }
+  .text-link[aria-current="page"] { opacity: 1; font-weight: 600 !important; color: var(--tinta); }
+  .header-cta { background: var(--oliva); color: #FFFFFF; padding: 8px 18px; border-radius: 999px; font-size: 13px; font-weight: 500; flex-shrink: 0; }
+  .menu-btn { display: none; background: none; border: 0; border-radius: 10px; width: 44px; height: 44px; padding: 0; color: var(--tinta); cursor: pointer; align-items: center; justify-content: center; }
+  .menu-btn:focus-visible { outline: 2px solid var(--oliva); outline-offset: 2px; }
   .nav-item { position: relative; display: flex; align-items: center; }
-  .nav-item > .text-link { padding: 10px 0; }
-  .submenu { display: none; position: absolute; top: 100%; left: -16px; min-width: 240px; flex-direction: column; background: #FFFFFF; border: 1px solid #EDE7D8; border-radius: 14px; padding: 8px; box-shadow: 0 16px 32px rgba(46,43,21,0.14); }
-  .submenu a { padding: 10px 12px; border-radius: 8px; font-size: 14px; font-weight: 500; color: #2E2B15; }
-  .submenu a:hover { background: #F3EFE2; }
+  .nav-item > .text-link { padding: 22px 0; }
+  .submenu { display: none; position: absolute; top: 100%; left: -20px; min-width: 250px; flex-direction: column; background: rgba(251,250,247,0.97); -webkit-backdrop-filter: blur(18px); backdrop-filter: blur(18px); border: 1px solid var(--linea); border-radius: 16px; padding: 10px; box-shadow: 0 24px 48px rgba(31,29,18,0.12); }
+  .submenu a { padding: 10px 12px; border-radius: 10px; font-size: 14px; font-weight: 500; color: var(--tinta); }
+  .submenu a:hover { background: var(--gris); }
   .nav-item:hover .submenu, .nav-item:focus-within .submenu { display: flex; }
   .barra-movil { display: none; }
   .aside-cta { position: sticky; top: 96px; }
 
-  .toc { background: #F3EFE2; border-radius: 16px; padding: 20px 24px; margin: 0 0 32px; }
-  .toc p { margin: 0 0 8px; font-size: 14px; font-weight: 700; color: #2E2B15; }
+  /* Piezas comunes */
+  .eyebrow { display: inline-block; font-size: 13px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: var(--terracota); }
+  .titular { margin: 0; font-family: var(--serif); font-weight: 600; letter-spacing: -0.02em; line-height: 1.06; color: var(--tinta); }
+  .titular-xl { font-size: clamp(40px, 6.4vw, 80px); }
+  .titular-l { font-size: clamp(34px, 4.6vw, 56px); }
+  .titular-m { font-size: clamp(28px, 3.2vw, 40px); }
+  .bajada { margin: 0; font-size: clamp(17px, 1.6vw, 21px); line-height: 1.55; color: var(--texto); }
+  .boton { display: inline-flex; align-items: center; justify-content: center; gap: 8px; background: var(--oliva); color: #FFFFFF; padding: 14px 28px; border-radius: 999px; font-size: 16px; font-weight: 500; border: 0; transition: background-color .2s ease, transform .2s ease; }
+  .boton:hover { background: var(--oliva-osc); color: #FFFFFF; }
+  .boton-claro { background: #FFFFFF; color: var(--tinta); }
+  .boton-claro:hover { background: #EFEBDD; color: var(--tinta); }
+  .enlace-flecha { font-size: 16px; font-weight: 500; color: var(--oliva); display: inline-flex; align-items: center; gap: 4px; }
+  .enlace-flecha::after { content: "›"; font-size: 1.25em; line-height: 1; transition: transform .2s ease; }
+  .enlace-flecha:hover::after { transform: translateX(3px); }
+  .enlace-flecha:hover { text-decoration: underline; text-underline-offset: 4px; }
+
+  .toc { background: var(--gris); border-radius: 18px; padding: 22px 26px; margin: 0 0 36px; }
+  .toc p { margin: 0 0 8px; font-size: 14px; font-weight: 700; color: var(--tinta); }
   .toc ol { margin: 0; padding-left: 20px; font-size: 15px; line-height: 1.5; }
   .toc li { margin-bottom: 6px; }
   .chips { display: flex; flex-wrap: wrap; gap: 10px; }
-  .chips a { background: #FBF9F4; border: 1px solid #D9D3BE; border-radius: 999px; padding: 10px 18px; font-size: 14px; font-weight: 600; color: #2E2B15; }
-  .chips a:hover { border-color: #69662C; }
-  .text-link[aria-current="page"] { color: #69662C; font-weight: 600 !important; }
+  .chips a { background: #FFFFFF; border: 1px solid var(--linea); border-radius: 999px; padding: 10px 18px; font-size: 14px; font-weight: 500; color: var(--tinta); transition: border-color .2s ease; }
+  .chips a:hover { border-color: var(--oliva); }
 
-  .btn { transition: background-color .15s ease, color .15s ease, border-color .15s ease; }
-  .btn-solid:hover { background-color: #4F4C20 !important; }
+  .btn { transition: background-color .2s ease, color .2s ease, border-color .2s ease; }
+  .btn-solid:hover { background-color: var(--oliva-osc) !important; }
   .btn-solid-inverse:hover { background-color: #EFEBDD !important; }
-  .btn-outline:hover { background-color: #2E2B15 !important; color: #FFFFFF !important; }
+  .btn-outline:hover { background-color: var(--tinta) !important; color: #FFFFFF !important; }
 
-  input, textarea, .btn, a { outline-offset: 2px; }
-  input:focus-visible, textarea:focus-visible, .btn:focus-visible, a:focus-visible {
-    outline: 2px solid #69662C;
-    outline-offset: 2px;
-  }
-  input, textarea { border-color: #D9D3BE; }
-  input:focus, textarea:focus { border-color: #69662C; }
+  input, textarea, .btn, a, button { outline-offset: 2px; }
+  input:focus-visible, textarea:focus-visible, .btn:focus-visible, a:focus-visible, button:focus-visible { outline: 2px solid var(--oliva); outline-offset: 2px; }
+  input, textarea { border-color: var(--linea); }
+  input:focus, textarea:focus { border-color: var(--oliva); }
 
-  .skip-link { position: absolute; left: -9999px; top: 0; background: #69662C; color: #FFFFFF; padding: 12px 20px; border-radius: 0 0 10px 0; z-index: 1000; }
+  .skip-link { position: absolute; left: -9999px; top: 0; background: var(--oliva); color: #FFFFFF; padding: 12px 20px; border-radius: 0 0 10px 0; z-index: 1000; }
   .skip-link:focus { left: 0; }
 
-  .card-link { transition: border-color .15s ease, transform .15s ease; }
-  .card-link:hover { border-color: #69662C !important; transform: translateY(-2px); }
+  .card-link { transition: border-color .2s ease, transform .3s ease, box-shadow .3s ease; }
+  .card-link:hover { transform: translateY(-3px); box-shadow: 0 18px 40px rgba(31,29,18,0.10); }
 
   /* Texto largo de páginas de servicio y artículos del blog */
-  .prose { font-size: 17px; line-height: 1.75; color: #3A3726; }
-  .prose h2 { font-size: 26px; line-height: 1.3; color: #2E2B15; margin: 48px 0 16px; }
-  .prose h3 { font-size: 20px; line-height: 1.4; color: #2E2B15; margin: 32px 0 10px; }
+  .prose { font-size: 18px; line-height: 1.75; color: #3A3726; }
+  .prose h2 { font-size: 32px; line-height: 1.2; color: var(--tinta); margin: 56px 0 18px; }
+  .prose h3 { font-size: 20px; line-height: 1.4; font-weight: 600; color: var(--tinta); margin: 32px 0 10px; }
   .prose p { margin: 0 0 18px; }
   .prose ul, .prose ol { margin: 0 0 18px; padding-left: 24px; }
   .prose li { margin-bottom: 8px; }
   .prose a { text-decoration: underline; text-underline-offset: 3px; }
-  .prose a:hover { color: #4F4C20; }
-  .prose strong { color: #2E2B15; }
+  .prose a:hover { color: var(--oliva-osc); }
+  .prose strong { color: var(--tinta); }
   .prose > :first-child { margin-top: 0; }
 
-  .footer-link { color: #D8D5C2; font-size: 14px; }
+  /* Portada */
+  .portada { text-align: center; padding: 88px 0 0; }
+  .aviso-2027 { display: inline-flex; align-items: center; gap: 8px; background: #FFFFFF; border: 1px solid var(--linea); border-radius: 999px; padding: 7px 16px 7px 8px; font-size: 14px; font-weight: 500; color: var(--tinta); margin-bottom: 28px; }
+  .aviso-2027 b { background: var(--coral); color: var(--tinta); border-radius: 999px; padding: 3px 10px; font-size: 12px; font-weight: 600; }
+  .portada .titular { max-width: 980px; margin: 0 auto; }
+  .portada .bajada { max-width: 680px; margin: 26px auto 0; }
+  .portada-acciones { display: flex; justify-content: center; align-items: center; gap: 28px; flex-wrap: wrap; margin-top: 36px; }
+  .portada-modalidades { margin: 22px 0 0; font-size: 14px; color: var(--suave); }
+  .portada-modalidades span + span::before { content: "·"; margin: 0 10px; color: var(--coral); }
+  .portada-foto { margin: 64px auto 0; max-width: 1360px; padding: 0 20px; }
+  .portada-foto img { display: block; width: 100%; height: clamp(320px, 52vw, 640px); object-fit: cover; border-radius: 28px; }
+
+  .datos { border-top: 1px solid var(--linea); border-bottom: 1px solid var(--linea); margin-top: 96px; }
+  .datos-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .dato { padding: 40px 28px; border-left: 1px solid var(--linea); }
+  .dato:first-child { border-left: 0; padding-left: 0; }
+  .dato strong { display: block; font-family: var(--serif); font-weight: 600; font-size: clamp(40px, 4.4vw, 60px); line-height: 1; color: var(--oliva); letter-spacing: -0.02em; }
+  .dato span { display: block; margin-top: 12px; font-size: 15px; line-height: 1.45; color: var(--texto); }
+
+  .seccion { padding: 120px 0; }
+  .seccion-cabeza { text-align: center; max-width: 760px; margin: 0 auto 56px; display: flex; flex-direction: column; gap: 14px; align-items: center; }
+
+  .tiles { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+  .tile { position: relative; border-radius: 28px; padding: 52px 48px; min-height: 380px; display: flex; flex-direction: column; align-items: flex-start; gap: 14px; overflow: hidden; color: var(--tinta); }
+  .tile-icono { width: 64px; height: 64px; border-radius: 20px; background: rgba(255,255,255,0.7); display: flex; align-items: center; justify-content: center; margin-bottom: 18px; }
+  .tile-icono svg { width: 32px; height: 32px; }
+  .tile h3 { margin: 0; font-family: var(--serif); font-weight: 600; font-size: clamp(32px, 3.4vw, 44px); letter-spacing: -0.02em; line-height: 1.05; }
+  .tile p { margin: 0; font-size: 17px; line-height: 1.55; color: var(--texto); max-width: 420px; }
+  .tile-acciones { margin-top: auto; padding-top: 18px; display: flex; gap: 24px; flex-wrap: wrap; align-items: center; }
+  .tile-oscuro { background: var(--noche); color: #FFFFFF; justify-content: center; }
+  .tile-oscuro h3 { color: #FFFFFF; }
+  .tile-oscuro p { color: #CFCBB6; }
+
+  .reportaje { display: grid; grid-template-columns: 1.15fr 1fr; gap: 72px; align-items: center; }
+  .reportaje img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 24px; }
+  .reportaje-texto { display: flex; flex-direction: column; gap: 22px; align-items: flex-start; }
+  .cita { margin: 0; font-family: var(--serif); font-style: italic; font-weight: 500; font-size: clamp(22px, 2.2vw, 28px); line-height: 1.4; color: var(--tinta); border-left: 3px solid var(--coral); padding-left: 22px; }
+  .galeria { display: grid; grid-template-columns: 2fr 1fr 1fr; grid-template-rows: 260px 260px; gap: 16px; margin-top: 72px; }
+  .galeria img { display: block; width: 100%; height: 100%; object-fit: cover; border-radius: 20px; }
+  .galeria img:first-child { grid-row: span 2; }
+  .galeria img:nth-child(4) { grid-column: 2 / span 2; }
+
+  .convenios-banda { background: var(--noche); color: #FFFFFF; }
+  .convenios-banda .titular { color: #FFFFFF; }
+  .convenios-banda .bajada { color: #CFCBB6; }
+  .convenios-banda .eyebrow { color: var(--coral); }
+  .convenios-lista { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); border-top: 1px solid rgba(255,255,255,0.16); margin-top: 8px; }
+  .convenio { padding: 32px 24px 8px 0; display: flex; flex-direction: column; gap: 14px; }
+  .convenio i { display: block; width: 28px; height: 3px; border-radius: 2px; }
+  .convenio span { font-family: var(--serif); font-weight: 600; font-size: clamp(24px, 2.4vw, 32px); line-height: 1.15; color: #FFFFFF; letter-spacing: -0.01em; }
+  .convenios-banda .enlace-flecha { color: #FFFFFF; }
+
+  .js .reveal { opacity: 0; transform: translateY(28px); transition: opacity .9s cubic-bezier(.2,.7,.2,1), transform .9s cubic-bezier(.2,.7,.2,1); }
+  .js .reveal.visible { opacity: 1; transform: none; }
+
+  .footer-link { color: #BDB9A3; font-size: 14px; transition: color .2s ease; }
   .footer-link:hover { color: #FFFFFF; }
 
   @media (prefers-reduced-motion: reduce) {
     html { scroll-behavior: auto; }
-    .btn, .card-link { transition: none; }
+    .btn, .card-link, .boton, .enlace-flecha::after { transition: none; }
     .card-link:hover { transform: none; }
+    .js .reveal { opacity: 1; transform: none; transition: none; }
+  }
+
+  @media (max-width: 1000px) {
+    .reportaje { grid-template-columns: 1fr; gap: 40px; }
+    .datos-grid, .convenios-lista { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .dato:nth-child(3) { border-left: 0; padding-left: 0; }
+    .dato:nth-child(n+3) { border-top: 1px solid var(--linea); }
   }
 
   @media (max-width: 900px) {
-    html { scroll-padding-top: 84px; }
-    .header-inner { flex-wrap: wrap; padding: 8px 20px; row-gap: 0; }
-    .header-logo img { height: 48px; width: 49px; }
+    html { scroll-padding-top: 72px; }
+    .contenedor { padding-left: 20px; padding-right: 20px; }
+    .header-inner { flex-wrap: wrap; padding: 0 20px; height: auto; min-height: 58px; row-gap: 0; }
+    .header-logo { min-height: 58px; }
     .header-cta { display: none; }
     .menu-btn { display: flex; }
     .js .header-nav { display: none; }
-    .header-nav { order: 3; width: 100%; flex-direction: column; align-items: stretch; gap: 0; padding: 8px 0 12px; max-height: calc(100vh - 70px); overflow-y: auto; }
+    .header-nav { order: 3; width: 100%; flex-direction: column; align-items: stretch; gap: 0; padding: 4px 0 16px; max-height: calc(100vh - 60px); overflow-y: auto; }
     .js .header-nav.abierto { display: flex; }
-    .header-nav .text-link { display: block; padding: 12px 4px; font-size: 16px; }
+    .header-nav .text-link { display: block; padding: 14px 4px; font-size: 22px; font-family: var(--serif); font-weight: 600; opacity: 1; border-bottom: 1px solid var(--linea); }
     .nav-item { display: block; }
-    .submenu { display: flex; position: static; border: 0; box-shadow: none; padding: 0 0 4px 12px; min-width: 0; }
-    .submenu a { padding: 10px 4px; font-size: 15px; }
-    .barra-movil { display: flex; gap: 10px; position: fixed; left: 0; right: 0; bottom: 0; z-index: 80; background: #FFFFFF; border-top: 1px solid #EDE7D8; padding: 10px 20px; }
-    .barra-movil a { display: block; flex: 1; text-align: center; background: #69662C; color: #FFFFFF; padding: 13px; border-radius: 999px; font-size: 15px; font-weight: 600; }
-    .barra-movil .barra-tel { flex: 0 0 34%; background: #FFFFFF; color: #2E2B15; border: 1.5px solid #69662C; }
+    .nav-item > .text-link { padding: 14px 4px; }
+    .submenu { display: flex; position: static; border: 0; box-shadow: none; padding: 4px 0 8px 12px; min-width: 0; background: transparent; }
+    .submenu a { padding: 9px 4px; font-size: 15px; }
+    .barra-movil { display: flex; gap: 10px; position: fixed; left: 0; right: 0; bottom: 0; z-index: 80; background: rgba(251,250,247,0.92); -webkit-backdrop-filter: blur(18px); backdrop-filter: blur(18px); border-top: 1px solid var(--linea); padding: 10px 20px; }
+    .barra-movil a { display: block; flex: 1; text-align: center; background: var(--oliva); color: #FFFFFF; padding: 13px; border-radius: 999px; font-size: 15px; font-weight: 600; }
+    .barra-movil .barra-tel { flex: 0 0 34%; background: #FFFFFF; color: var(--tinta); border: 1.5px solid var(--oliva); }
     .boton-whatsapp { bottom: 84px !important; right: 16px !important; }
     footer { padding-bottom: 72px; }
     .aside-cta { position: static; }
-    .fotos-grid { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; gap: 10px !important; }
-    .hero-inner { flex-direction: column; }
-    .hero-inner > div { min-width: 0 !important; width: 100%; }
-    .hero-media { height: auto !important; padding: 24px 0; }
+    .portada { padding-top: 56px; }
+    .portada-foto { padding: 0 12px; margin-top: 44px; }
+    .portada-foto img { border-radius: 20px; }
+    .datos { margin-top: 64px; }
+    .dato { padding: 28px 16px; }
+    .seccion { padding: 80px 0; }
+    .tiles { grid-template-columns: 1fr; }
+    .tile { padding: 40px 28px; min-height: 0; border-radius: 22px; }
+    .galeria { grid-template-columns: 1fr 1fr; grid-template-rows: 220px 160px 160px; gap: 10px; margin-top: 48px; }
+    .galeria img:first-child { grid-row: auto; grid-column: span 2; }
+    .galeria img:nth-child(4) { grid-column: span 2; }
     .servicios-grid { grid-template-columns: 1fr !important; }
     .novedades-grid { grid-template-columns: 1fr !important; }
-    .convenios-inner { flex-direction: column; }
-    .contacto-grid { grid-template-columns: 1fr !important; }
-    .articulo-grid { grid-template-columns: 1fr !important; }
-    .footer-grid { grid-template-columns: 1fr !important; }
-    h1 { font-size: 34px !important; }
-    .prose { font-size: 16px; }
+    .contacto-grid { grid-template-columns: 1fr !important; padding-left: 20px !important; padding-right: 20px !important; }
+    .articulo-grid { grid-template-columns: 1fr !important; padding-left: 20px !important; padding-right: 20px !important; }
+    .footer-grid { grid-template-columns: 1fr 1fr !important; }
+    .cabecera-interior { padding-left: 20px !important; padding-right: 20px !important; }
+    .prose { font-size: 17px; }
+    .prose h2 { font-size: 27px; }
   }
 
-  @media (max-width: 440px) {
-    .hero-circulo { width: 80vw !important; height: 80vw !important; }
-    .hero-circulo-interior { width: 66vw !important; height: 66vw !important; }
-    .hero-logo { width: 49vw !important; height: auto !important; }
+  @media (max-width: 520px) {
+    .datos-grid, .convenios-lista { grid-template-columns: 1fr; }
+    .dato { border-left: 0 !important; padding-left: 0 !important; border-top: 1px solid var(--linea); }
+    .dato:first-child { border-top: 0; }
+    .footer-grid { grid-template-columns: 1fr !important; }
+    .portada-acciones { gap: 18px; }
   }
 </style>
 <script type="application/ld+json">
@@ -211,16 +321,14 @@
 
 <a href="#contenido-principal" class="skip-link">Saltar al contenido principal</a>
 
-<div style="width: 100%; background: #FBF9F4; color: #2E2B15;">
-
 <header class="site-header">
   <div class="header-inner">
     <a href="/clinicatrazosweb/" class="header-logo" aria-label="Clínica Trazos, ir al inicio">
       <img src="/clinicatrazosweb/assets/logo-130.webp" alt="" width="65" height="64">
-      <span style="font-size: 19px; font-weight: 700; letter-spacing: 0.01em; color: #2E2B15;">Clínica Trazos</span>
+      <span>Clínica Trazos</span>
     </a>
     <button type="button" class="menu-btn" aria-expanded="false" aria-controls="menu-principal" aria-label="Abrir menú">
-      <svg aria-hidden="true" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="4" y1="7" x2="20" y2="7"></line><line x1="4" y1="12" x2="20" y2="12"></line><line x1="4" y1="17" x2="20" y2="17"></line></svg>
+      <svg aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><line x1="4" y1="9" x2="20" y2="9"></line><line x1="4" y1="15" x2="20" y2="15"></line></svg>
     </button>
     <nav id="menu-principal" class="header-nav" aria-label="Navegación principal">
       <a href="/clinicatrazosweb/" class="text-link">Inicio</a>
@@ -233,96 +341,102 @@
 </header>
 
 <main id="contenido-principal">
-<section style="width: 100%; background: #F3EFE2;">
-  <div style="max-width: 1200px; margin: 0 auto; padding: 40px 32px 64px;">
-    <nav aria-label="Ruta de navegación" style="font-size: 14px; color: #6B5A40; margin-bottom: 32px;"><a href="/clinicatrazosweb/" style="color: #6B5A40;">Inicio</a> <span aria-hidden="true">/</span> <span aria-current="page">Servicios</span></nav>
-    <div style="max-width: 780px; display: flex; flex-direction: column; gap: 16px;">
-      <span style="font-size: 13px; font-weight: 700; letter-spacing: 2px; text-transform: uppercase; color: #8A5240;">Servicios</span>
-      <h1 style="margin: 0; font-size: 44px; line-height: 1.15; font-weight: 700; color: #2E2B15;">Terapias y nutrición en Rivera</h1>
-      <p style="margin: 0; font-size: 19px; line-height: 1.6; color: #4A4736;">Psicomotricidad, Fonoaudiología, Psicopedagogía, Psicología y Nutrición en un mismo equipo, junto a cada persona y su familia.</p>
+<section style="width: 100%; background: var(--papel); border-bottom: 1px solid var(--linea);">
+  <div class="cabecera-interior" style="max-width: 1200px; margin: 0 auto; padding: 28px 32px 80px;">
+    <nav aria-label="Ruta de navegación" style="font-size: 13px; color: var(--suave); margin-bottom: 64px;"><a href="/clinicatrazosweb/" style="color: var(--suave);">Inicio</a> <span aria-hidden="true">›</span> <span aria-current="page">Servicios</span></nav>
+    <div style="max-width: 860px; display: flex; flex-direction: column; gap: 20px;">
+      <span class="eyebrow">Servicios</span>
+      <h1 class="titular titular-l">Terapias y nutrición en Rivera</h1>
+      <p class="bajada" style="max-width: 720px;">Psicomotricidad, Fonoaudiología, Psicopedagogía, Psicología y Nutrición en un mismo equipo, junto a cada persona y su familia.</p>
     </div>
   </div>
 </section>
-<section style="width: 100%; background: #FFFFFF;">
-  <div style="max-width: 1200px; margin: 0 auto; padding: 72px 32px;">
-    <h2 style="margin: 0 0 32px; font-size: 30px; font-weight: 700; color: #2E2B15;">Un abordaje integral para cada etapa</h2>
-    <div class="servicios-grid" style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px;">
-      <a href="/clinicatrazosweb/psicomotricidad-rivera/" class="card-link" style="background: #FBF9F4; border: 1px solid #EDE7D8; border-radius: 20px; padding: 32px; display: flex; flex-direction: column; gap: 16px; color: inherit;">
-        <div aria-hidden="true" style="width: 56px; height: 56px; border-radius: 16px; background: #FBE3D6; display: flex; align-items: center; justify-content: center; color: #B85C3E;">
-          <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="5" r="2"></circle><line x1="12" y1="9" x2="12" y2="13"></line><line x1="12" y1="13" x2="8" y2="19"></line><line x1="12" y1="13" x2="16" y2="19"></line><line x1="12" y1="10" x2="8" y2="13"></line><line x1="12" y1="10" x2="16" y2="13"></line></svg>
+<section class="seccion" style="padding-top: 72px;">
+  <div class="contenedor">
+    <div class="tiles">
+      <article class="tile reveal" style="background: #FBE3D6;">
+        <div class="tile-icono" aria-hidden="true" style="color: #B85C3E;"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="5" r="2"></circle><line x1="12" y1="9" x2="12" y2="13"></line><line x1="12" y1="13" x2="8" y2="19"></line><line x1="12" y1="13" x2="16" y2="19"></line><line x1="12" y1="10" x2="8" y2="13"></line><line x1="12" y1="10" x2="16" y2="13"></line></svg></div>
+        <h3>Psicomotricidad</h3>
+        <p>Trabajamos el movimiento, el equilibrio y la coordinación en cada etapa de la vida.</p>
+        <div class="tile-acciones">
+          <a href="/clinicatrazosweb/psicomotricidad-rivera/" class="boton" aria-label="Más información sobre Psicomotricidad">Más información</a>
+          <a href="/clinicatrazosweb/contacto/" class="enlace-flecha" style="color: var(--tinta);">Agendar</a>
         </div>
-        <h3 style="margin: 0; font-size: 19px; font-weight: 600; color: #2E2B15;">Psicomotricidad</h3>
-        <p style="margin: 0; font-size: 15px; line-height: 1.6; color: #4A4736;">Trabajamos el movimiento, el equilibrio y la coordinación en cada etapa de la vida.</p>
-        <span style="margin-top: auto; font-size: 14px; font-weight: 600; color: #69662C;">Psicomotricidad en Rivera →</span>
-      </a>
+      </article>
 
-      <a href="/clinicatrazosweb/fonoaudiologia-rivera/" class="card-link" style="background: #FBF9F4; border: 1px solid #EDE7D8; border-radius: 20px; padding: 32px; display: flex; flex-direction: column; gap: 16px; color: inherit;">
-        <div aria-hidden="true" style="width: 56px; height: 56px; border-radius: 16px; background: #FCEFD2; display: flex; align-items: center; justify-content: center; color: #8A6A1F;">
-          <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="5" width="16" height="10" rx="3"></rect><path d="M8 15L6 19L10 17Z"></path><circle cx="9" cy="10" r="0.8"></circle><circle cx="12" cy="10" r="0.8"></circle><circle cx="15" cy="10" r="0.8"></circle></svg>
+      <article class="tile reveal" style="background: #FCEFD2;">
+        <div class="tile-icono" aria-hidden="true" style="color: #8A6A1F;"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="5" width="16" height="10" rx="3"></rect><path d="M8 15L6 19L10 17Z"></path><circle cx="9" cy="10" r="0.8"></circle><circle cx="12" cy="10" r="0.8"></circle><circle cx="15" cy="10" r="0.8"></circle></svg></div>
+        <h3>Fonoaudiología</h3>
+        <p>Trabajamos el lenguaje, el habla y la comunicación, desde la primera infancia hasta la adultez.</p>
+        <div class="tile-acciones">
+          <a href="/clinicatrazosweb/fonoaudiologia-rivera/" class="boton" aria-label="Más información sobre Fonoaudiología">Más información</a>
+          <a href="/clinicatrazosweb/contacto/" class="enlace-flecha" style="color: var(--tinta);">Agendar</a>
         </div>
-        <h3 style="margin: 0; font-size: 19px; font-weight: 600; color: #2E2B15;">Fonoaudiología</h3>
-        <p style="margin: 0; font-size: 15px; line-height: 1.6; color: #4A4736;">Trabajamos el lenguaje, el habla y la comunicación, desde la primera infancia hasta la adultez.</p>
-        <span style="margin-top: auto; font-size: 14px; font-weight: 600; color: #69662C;">Fonoaudiología en Rivera →</span>
-      </a>
+      </article>
 
-      <a href="/clinicatrazosweb/psicopedagogia-rivera/" class="card-link" style="background: #FBF9F4; border: 1px solid #EDE7D8; border-radius: 20px; padding: 32px; display: flex; flex-direction: column; gap: 16px; color: inherit;">
-        <div aria-hidden="true" style="width: 56px; height: 56px; border-radius: 16px; background: #F5D9CB; display: flex; align-items: center; justify-content: center; color: #A85A3A;">
-          <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 7L4 6V17L12 18Z"></path><path d="M12 7L20 6V17L12 18Z"></path><line x1="12" y1="7" x2="12" y2="18"></line></svg>
+      <article class="tile reveal" style="background: #F5D9CB;">
+        <div class="tile-icono" aria-hidden="true" style="color: #A85A3A;"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 7L4 6V17L12 18Z"></path><path d="M12 7L20 6V17L12 18Z"></path><line x1="12" y1="7" x2="12" y2="18"></line></svg></div>
+        <h3>Psicopedagogía</h3>
+        <p>Acompañamos los procesos de aprendizaje, atención y desempeño escolar.</p>
+        <div class="tile-acciones">
+          <a href="/clinicatrazosweb/psicopedagogia-rivera/" class="boton" aria-label="Más información sobre Psicopedagogía">Más información</a>
+          <a href="/clinicatrazosweb/contacto/" class="enlace-flecha" style="color: var(--tinta);">Agendar</a>
         </div>
-        <h3 style="margin: 0; font-size: 19px; font-weight: 600; color: #2E2B15;">Psicopedagogía</h3>
-        <p style="margin: 0; font-size: 15px; line-height: 1.6; color: #4A4736;">Acompañamos los procesos de aprendizaje, atención y desempeño escolar.</p>
-        <span style="margin-top: auto; font-size: 14px; font-weight: 600; color: #69662C;">Psicopedagogía en Rivera →</span>
-      </a>
+      </article>
 
-      <a href="/clinicatrazosweb/psicologia-infantil-rivera/" class="card-link" style="background: #FBF9F4; border: 1px solid #EDE7D8; border-radius: 20px; padding: 32px; display: flex; flex-direction: column; gap: 16px; color: inherit;">
-        <div aria-hidden="true" style="width: 56px; height: 56px; border-radius: 16px; background: #E7D9D2; display: flex; align-items: center; justify-content: center; color: #7A4A38;">
-          <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="7"></circle><circle cx="12" cy="12" r="2.5"></circle><line x1="12" y1="3" x2="12" y2="5.5"></line><line x1="12" y1="18.5" x2="12" y2="21"></line></svg>
+      <article class="tile reveal" style="background: #E7D9D2;">
+        <div class="tile-icono" aria-hidden="true" style="color: #7A4A38;"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="7"></circle><circle cx="12" cy="12" r="2.5"></circle><line x1="12" y1="3" x2="12" y2="5.5"></line><line x1="12" y1="18.5" x2="12" y2="21"></line></svg></div>
+        <h3>Psicología</h3>
+        <p>Sostenemos el bienestar emocional de niños, adolescentes y adultos.</p>
+        <div class="tile-acciones">
+          <a href="/clinicatrazosweb/psicologia-infantil-rivera/" class="boton" aria-label="Más información sobre Psicología">Más información</a>
+          <a href="/clinicatrazosweb/contacto/" class="enlace-flecha" style="color: var(--tinta);">Agendar</a>
         </div>
-        <h3 style="margin: 0; font-size: 19px; font-weight: 600; color: #2E2B15;">Psicología</h3>
-        <p style="margin: 0; font-size: 15px; line-height: 1.6; color: #4A4736;">Sostenemos el bienestar emocional de niños, adolescentes y adultos.</p>
-        <span style="margin-top: auto; font-size: 14px; font-weight: 600; color: #69662C;">Psicología en Rivera →</span>
-      </a>
+      </article>
 
-      <a href="/clinicatrazosweb/nutricion-rivera/" class="card-link" style="background: #FBF9F4; border: 1px solid #EDE7D8; border-radius: 20px; padding: 32px; display: flex; flex-direction: column; gap: 16px; color: inherit;">
-        <div aria-hidden="true" style="width: 56px; height: 56px; border-radius: 16px; background: #E4E8D9; display: flex; align-items: center; justify-content: center; color: #69662C;">
-          <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 8C10 6.5 5 6.5 5 12C5 17 8 21 10 21C11 21 11.3 20.5 12 20.5C12.7 20.5 13 21 14 21C16 21 19 17 19 12C19 6.5 14 6.5 12 8Z"></path><path d="M12 8C12 6 13 4 15 3"></path></svg>
+      <article class="tile reveal" style="background: #E4E8D9;">
+        <div class="tile-icono" aria-hidden="true" style="color: #69662C;"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 8C10 6.5 5 6.5 5 12C5 17 8 21 10 21C11 21 11.3 20.5 12 20.5C12.7 20.5 13 21 14 21C16 21 19 17 19 12C19 6.5 14 6.5 12 8Z"></path><path d="M12 8C12 6 13 4 15 3"></path></svg></div>
+        <h3>Nutrición</h3>
+        <p>Acompañamos la alimentación de niños, adolescentes y adultos, con pautas posibles para cada familia.</p>
+        <div class="tile-acciones">
+          <a href="/clinicatrazosweb/nutricion-rivera/" class="boton" aria-label="Más información sobre Nutrición">Más información</a>
+          <a href="/clinicatrazosweb/contacto/" class="enlace-flecha" style="color: var(--tinta);">Agendar</a>
         </div>
-        <h3 style="margin: 0; font-size: 19px; font-weight: 600; color: #2E2B15;">Nutrición</h3>
-        <p style="margin: 0; font-size: 15px; line-height: 1.6; color: #4A4736;">Acompañamos la alimentación de niños, adolescentes y adultos, con pautas posibles para cada familia.</p>
-        <span style="margin-top: auto; font-size: 14px; font-weight: 600; color: #69662C;">Nutrición en Rivera →</span>
-      </a>
+      </article>
 
-      <div style="background: #69662C; border-radius: 20px; padding: 32px; display: flex; flex-direction: column; gap: 16px; justify-content: center;">
-        <h3 style="margin: 0; font-size: 19px; font-weight: 600; color: #FFFFFF;">¿No sabés qué servicio necesitás?</h3>
-        <p style="margin: 0; font-size: 15px; line-height: 1.6; color: #E4E4D5;">Escribinos y te orientamos según la edad y la situación de cada persona.</p>
-        <a href="/clinicatrazosweb/contacto/" class="btn btn-solid-inverse" style="background: #FFFFFF; color: #69662C; padding: 12px 20px; border-radius: 999px; font-weight: 600; font-size: 14px; align-self: flex-start;">Contactanos</a>
+      <div class="tile tile-oscuro reveal">
+        <h3>¿No sabés qué servicio necesitás?</h3>
+        <p>Escribinos y te orientamos según la edad y la situación de cada persona.</p>
+        <div class="tile-acciones">
+          <a href="/clinicatrazosweb/contacto/" class="boton boton-claro">Contactanos</a>
+        </div>
       </div>
     </div>
   </div>
 </section>
 </main>
 
-<footer style="width: 100%; background: #211F10;">
-  <div class="footer-grid" style="max-width: 1200px; margin: 0 auto; padding: 56px 32px 24px; display: grid; grid-template-columns: 1.3fr 1fr 1fr; gap: 40px;">
-    <div style="display: flex; flex-direction: column; gap: 12px;">
-      <span style="font-size: 18px; font-weight: 700; letter-spacing: 2px; color: #FFFFFF;">TRAZOS</span>
-      <p style="margin: 0; font-size: 14px; line-height: 1.7; color: #D8D5C2;">Psicomotricidad, Fonoaudiología, Psicopedagogía, Psicología y Nutrición en Rivera.</p>
-      <address style="font-style: normal; font-size: 14px; line-height: 1.8; color: #D8D5C2;">
+<footer style="width: 100%; background: var(--noche);">
+  <div class="footer-grid contenedor" style="padding-top: 72px; padding-bottom: 40px; display: grid; grid-template-columns: 1.4fr 1fr 1fr; gap: 48px;">
+    <div style="display: flex; flex-direction: column; gap: 16px;">
+      <span style="font-family: var(--serif); font-size: 30px; font-weight: 600; letter-spacing: -0.01em; color: #FFFFFF;">Clínica Trazos</span>
+      <p style="margin: 0; font-family: var(--serif); font-style: italic; font-size: 18px; line-height: 1.5; color: #E4E0CB;">Grandes historias empiezan con pequeños trazos.</p>
+      <address style="font-style: normal; font-size: 14px; line-height: 1.8; color: #BDB9A3;">
         Av. Sarandí 832, Rivera, Uruguay<br>
         <a class="footer-link" href="tel:+59892722229">+598 92 722 229</a><br>
         <a class="footer-link" href="mailto:clinicatrazos@gmail.com">clinicatrazos@gmail.com</a>
       </address>
     </div>
-    <nav aria-label="Servicios" style="display: flex; flex-direction: column; gap: 10px;">
-      <span style="font-size: 13px; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; color: #F09367;">Servicios</span>
+    <nav aria-label="Servicios" style="display: flex; flex-direction: column; gap: 12px;">
+      <span style="font-size: 12px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: var(--coral);">Servicios</span>
       <a class="footer-link" href="/clinicatrazosweb/psicomotricidad-rivera/">Psicomotricidad</a>
       <a class="footer-link" href="/clinicatrazosweb/fonoaudiologia-rivera/">Fonoaudiología</a>
       <a class="footer-link" href="/clinicatrazosweb/psicopedagogia-rivera/">Psicopedagogía</a>
       <a class="footer-link" href="/clinicatrazosweb/psicologia-infantil-rivera/">Psicología</a>
       <a class="footer-link" href="/clinicatrazosweb/nutricion-rivera/">Nutrición</a>
     </nav>
-    <nav aria-label="La clínica" style="display: flex; flex-direction: column; gap: 10px;">
-      <span style="font-size: 13px; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; color: #F09367;">La clínica</span>
+    <nav aria-label="La clínica" style="display: flex; flex-direction: column; gap: 12px;">
+      <span style="font-size: 12px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: var(--coral);">La clínica</span>
       <a class="footer-link" href="/clinicatrazosweb/convenios/">Convenios y BPS</a>
       
       <a class="footer-link" href="/clinicatrazosweb/servicios/">Todos los servicios</a>
@@ -330,12 +444,12 @@
       <a class="footer-link" href="/clinicatrazosweb/politica-de-privacidad/">Política de privacidad</a>
     </nav>
   </div>
-  <div style="max-width: 1200px; margin: 0 auto; padding: 20px 32px 32px; border-top: 1px solid #3A3720;">
-    <span style="font-size: 13px; color: #A8A48A;">© 2026 Clínica Trazos — Rivera, Uruguay</span>
+  <div class="contenedor" style="padding-top: 22px; padding-bottom: 36px; border-top: 1px solid #34321F; display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap;">
+    <span style="font-size: 13px; color: #9C987F;">© 2026 Clínica Trazos — Rivera, Uruguay</span>
+    <span style="font-size: 13px; color: #9C987F;">Psicomotricidad, Fonoaudiología, Psicopedagogía, Psicología y Nutrición en Rivera</span>
   </div>
 </footer>
 
-</div>
 <div class="barra-movil"><a class="barra-tel" href="tel:+59892722229">Llamar</a><a href="/clinicatrazosweb/contacto/">Agendar consulta</a></div>
 <a href="https://wa.me/59892722229" target="_blank" rel="noopener" aria-label="Escribir por WhatsApp" class="boton-whatsapp" style="position: fixed; bottom: 24px; right: 24px; width: 56px; height: 56px; border-radius: 50%; background: #25D366; display: flex; align-items: center; justify-content: center; box-shadow: 0 8px 20px rgba(0,0,0,0.25); z-index: 100;">
   <svg viewBox="0 0 24 24" width="30" height="30" fill="#FFFFFF" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.29-1.39a9.9 9.9 0 0 0 4.75 1.21h.01c5.46 0 9.9-4.45 9.9-9.91C21.96 6.45 17.5 2 12.04 2zm5.8 14.08c-.24.68-1.4 1.3-1.94 1.38-.5.08-1.12.11-1.81-.11-.42-.13-.95-.31-1.64-.6-2.88-1.24-4.76-4.14-4.9-4.33-.14-.19-1.17-1.56-1.17-2.98 0-1.42.74-2.11 1.01-2.4.26-.28.57-.35.76-.35h.55c.17 0 .41-.03.63.48.24.57.81 1.99.88 2.13.07.14.11.31.02.5-.09.19-.14.31-.28.47-.14.17-.29.37-.42.5-.14.14-.28.29-.12.57.16.28.72 1.19 1.55 1.92 1.06.95 1.96 1.24 2.24 1.38.28.14.44.12.6-.07.16-.19.68-.79.87-1.06.19-.28.37-.23.62-.14.26.09 1.63.77 1.91.91.28.14.47.21.53.33.07.13.07.71-.17 1.39z"></path></svg>
@@ -353,6 +467,15 @@
   document.addEventListener('keydown', function (e) {
     if (e.key === 'Escape' && nav.classList.contains('abierto')) { poner(false); btn.focus(); }
   });
+  var vistos = document.querySelectorAll('.reveal');
+  if ('IntersectionObserver' in window && vistos.length) {
+    var io = new IntersectionObserver(function (entradas) {
+      entradas.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('visible'); io.unobserve(e.target); } });
+    }, { rootMargin: '0px 0px -8% 0px' });
+    vistos.forEach(function (el) { io.observe(el); });
+  } else {
+    vistos.forEach(function (el) { el.classList.add('visible'); });
+  }
   var form = document.getElementById('form-contacto');
   if (form) form.addEventListener('submit', function (e) {
     e.preventDefault();

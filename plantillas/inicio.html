@@ -1,100 +1,93 @@
-<section id="inicio" aria-label="Inicio" style="width: 100%; background: #F3EFE2;">
-  <div class="hero-inner" style="max-width: 1200px; margin: 0 auto; padding: 96px 32px; display: flex; align-items: center; gap: 64px;">
-    <div style="flex: 1; display: flex; flex-direction: column; align-items: flex-start; gap: 24px; min-width: 380px;">
-      <div style="display: flex; flex-direction: column; gap: 8px;">
-        <div style="display: flex; align-items: baseline; gap: 8px;">
-          <span class="hero-rivera" style="font-size: clamp(40px, 5vw, 60px); line-height: 1; font-weight: 700; letter-spacing: -0.01em; color: #69662C;">{{hero_place}}</span>
-          <span style="font-size: 19px; font-weight: 500; color: #8A5240;">, Uruguay</span>
-        </div>
-        <div style="width: 52px; height: 3px; border-radius: 2px; background: #F09367;"></div>
-      </div>
-      <span style="background: #C2CCAB; color: #2E2B15; padding: 6px 16px; border-radius: 999px; font-size: 13px; font-weight: 600;">{{hero_badge}}</span>
-      <h1 style="margin: 0; font-size: 44px; line-height: 1.15; font-weight: 700; color: #2E2B15;">{{hero_title}}</h1>
-      <p style="margin: 0; font-size: 18px; line-height: 1.6; color: #4A4736; max-width: 480px;">{{hero_subtitle}}</p>
-      <div style="display: flex; gap: 12px; flex-wrap: wrap;">
-        <div style="background: #FFFFFF; border: 1.5px solid #69662C; border-radius: 999px; padding: 10px 18px; display: flex; align-items: center; gap: 8px;">
-          <div aria-hidden="true" style="width: 8px; height: 8px; border-radius: 50%; background: #69662C; flex-shrink: 0;"></div>
-          <span style="font-size: 14px; font-weight: 600; color: #2E2B15;">{{hero_modalidad_presencial}}</span>
-        </div>
-        <div style="background: #FFFFFF; border: 1.5px solid #69662C; border-radius: 999px; padding: 10px 18px; display: flex; align-items: center; gap: 8px;">
-          <div aria-hidden="true" style="width: 8px; height: 8px; border-radius: 50%; background: #F09367; flex-shrink: 0;"></div>
-          <span style="font-size: 14px; font-weight: 600; color: #2E2B15;">{{hero_modalidad_online}}</span>
-        </div>
-      </div>
-      <div style="display: flex; gap: 16px; flex-wrap: wrap;">
-        <a href="#contacto" class="btn btn-solid" style="background: #69662C; color: #FFFFFF; padding: 16px 32px; border-radius: 999px; font-weight: 600; font-size: 15px;">{{hero_cta_primary}}</a>
-        <a href="#servicios" class="btn btn-outline" style="background: transparent; color: #2E2B15; padding: 14px 32px; border-radius: 999px; font-weight: 600; font-size: 15px; border: 2px solid #2E2B15;">{{hero_cta_secondary}}</a>
-      </div>
+<section id="inicio" aria-label="Inicio" class="portada">
+  <div class="contenedor">
+    <a href="#contacto" class="aviso-2027"><b>2027</b> Inscripciones abiertas ›</a>
+    <h1 class="titular titular-xl">{{hero_title}}</h1>
+    <p class="bajada">{{hero_subtitle}}</p>
+    <div class="portada-acciones">
+      <a href="#contacto" class="boton">{{hero_cta_primary}}</a>
+      <a href="#servicios" class="enlace-flecha">{{hero_cta_secondary}}</a>
     </div>
-    <div class="hero-media" style="flex: 1; display: flex; justify-content: center; align-items: center; position: relative; height: 420px; min-width: 320px;">
-      <div class="hero-circulo" style="width: 360px; height: 360px; border-radius: 50%; background: #FDD0BD; display: flex; align-items: center; justify-content: center; position: relative;">
-        <div class="hero-circulo-interior" style="width: 296px; height: 296px; border-radius: 50%; background: #FFFFFF; box-shadow: 0 24px 48px rgba(46,43,21,0.16); display: flex; align-items: center; justify-content: center;">
-          <img src="{{BASE}}/assets/logo-444.webp" alt="Logo de {{site_title}}" width="222" height="220" class="hero-logo" style="width: 222px; height: 220px;">
-        </div>
-        <div style="position: absolute; bottom: -4px; left: -8px; background: #FFFFFF; border-radius: 16px; padding: 14px 20px; box-shadow: 0 12px 24px rgba(46,43,21,0.14); display: flex; align-items: center; gap: 10px;">
-          <div aria-hidden="true" style="width: 10px; height: 10px; border-radius: 50%; background: #F09367; flex-shrink: 0;"></div>
-          <span style="font-size: 13px; font-weight: 600; color: #2E2B15; white-space: nowrap;">{{hero_badge_media}}</span>
-        </div>
-      </div>
+    <p class="portada-modalidades"><span>{{hero_place}}, Uruguay</span><span>{{hero_modalidad_presencial}}</span><span>{{hero_modalidad_online}}</span></p>
+  </div>
+  <div class="portada-foto reveal">
+    <img src="{{BASE}}/assets/fotos/sala-grande.webp" alt="Sala de psicomotricidad de Clínica Trazos con colchonetas y bloques de colores" width="1920" height="1280" fetchpriority="high" decoding="async">
+  </div>
+</section>
+
+<section aria-label="La clínica en datos" class="contenedor">
+  <div class="datos reveal">
+    <div class="datos-grid">
+      <div class="dato"><strong>5</strong><span>especialidades en un mismo equipo</span></div>
+      <div class="dato"><strong>4</strong><span>convenios: Particular, BPS, Tutela Social Policial y Tutela Militar</span></div>
+      <div class="dato"><strong>6</strong><span>días por semana, de lunes a sábado</span></div>
+      <div class="dato"><strong>2</strong><span>modalidades: presencial y online</span></div>
     </div>
   </div>
 </section>
 
-<section id="servicios" aria-label="Servicios" style="width: 100%; background: #FFFFFF;">
-  <div style="max-width: 1200px; margin: 0 auto; padding: 96px 32px;">
-    <div style="max-width: 640px; margin: 0 auto 56px auto; display: flex; flex-direction: column; align-items: center; gap: 12px; text-align: center;">
-      <span style="font-size: 13px; font-weight: 700; letter-spacing: 2px; text-transform: uppercase; color: #8A5240;">{{servicios_eyebrow}}</span>
-      <h2 style="margin: 0; font-size: 34px; font-weight: 700; color: #2E2B15;">{{servicios_title}}</h2>
+<section id="servicios" aria-label="Servicios" class="seccion">
+  <div class="contenedor">
+    <div class="seccion-cabeza reveal">
+      <span class="eyebrow">{{servicios_eyebrow}}</span>
+      <h2 class="titular titular-l">{{servicios_title}}</h2>
     </div>
-    <div class="servicios-grid" style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px;">
+    <div class="tiles">
 {{SERVICIOS_CARDS}}
-      <div style="background: #69662C; border-radius: 20px; padding: 32px; display: flex; flex-direction: column; gap: 16px; justify-content: center;">
-        <h3 style="margin: 0; font-size: 19px; font-weight: 600; color: #FFFFFF;">{{servicios_cta_title}}</h3>
-        <p style="margin: 0; font-size: 15px; line-height: 1.6; color: #E4E4D5;">{{servicios_cta_text}}</p>
-        <a href="#contacto" class="btn btn-solid-inverse" style="background: #FFFFFF; color: #69662C; padding: 12px 20px; border-radius: 999px; font-weight: 600; font-size: 14px; align-self: flex-start;">{{servicios_cta_button}}</a>
+      <div class="tile tile-oscuro reveal">
+        <h3>{{servicios_cta_title}}</h3>
+        <p>{{servicios_cta_text}}</p>
+        <div class="tile-acciones">
+          <a href="#contacto" class="boton boton-claro">{{servicios_cta_button}}</a>
+        </div>
       </div>
-
     </div>
   </div>
 </section>
 
-<section id="convenios" aria-label="Convenios" style="width: 100%; background: #F3EFE2;">
-  <div class="convenios-inner" style="max-width: 1200px; margin: 0 auto; padding: 80px 32px; display: flex; gap: 48px; flex-wrap: wrap;">
-    <div style="flex: 1; min-width: min(320px, 100%); display: flex; flex-direction: column; gap: 16px; justify-content: center;">
-      <span style="font-size: 13px; font-weight: 700; letter-spacing: 2px; text-transform: uppercase; color: #8A5240;">{{convenios_eyebrow}}</span>
-      <h2 style="margin: 0; font-size: 30px; font-weight: 700; color: #2E2B15;">{{convenios_title}}</h2>
-      <p style="margin: 0; font-size: 16px; line-height: 1.6; color: #4A4736; max-width: 440px;">{{convenios_subtitle}}</p>
-      <a href="{{BASE}}/convenios/" class="text-link" style="font-size: 15px; font-weight: 600; color: #69662C;">Ayudas Extraordinarias de BPS: cómo funcionan →</a>
+<section id="clinica" aria-label="Conocé la clínica" class="seccion" style="background: var(--gris);">
+  <div class="contenedor">
+    <div class="reportaje">
+      <img class="reveal" src="{{BASE}}/assets/fotos/pintando-trazos.webp" alt="Manos pintando el cartel de Trazos el día de la inauguración en Rivera" width="1920" height="1280" loading="lazy" decoding="async">
+      <div class="reportaje-texto reveal">
+        <span class="eyebrow">Conocé la clínica</span>
+        <h2 class="titular titular-l">Grandes historias empiezan con pequeños trazos</h2>
+        <p class="bajada">Somos un equipo interdisciplinario en el centro de Rivera. Cada especialidad mira a la persona desde su lugar, y juntas acompañan a cada familia en su propio camino.</p>
+        <a href="{{BASE}}/servicios/" class="enlace-flecha">Conocé cómo trabajamos</a>
+      </div>
     </div>
-    <div style="flex: 1; min-width: min(320px, 100%); display: flex; flex-wrap: wrap; align-content: center; gap: 12px;">
+    <div class="galeria reveal">
+      <img src="{{BASE}}/assets/fotos/cuadro-trazos.webp" alt="Cuadro pintado con la palabra Trazos, la fecha de inauguración y Rivera, Uruguay" width="1920" height="1280" loading="lazy" decoding="async">
+      <img src="{{BASE}}/assets/fotos/material-grande.webp" alt="Rompecabezas de madera y material didáctico sobre una mesa" width="1920" height="1280" loading="lazy" decoding="async">
+      <img src="{{BASE}}/assets/fotos/muro-grande.webp" alt="Logo de Clínica Trazos en el muro, con la frase Grandes historias empiezan con pequeños trazos" width="1080" height="1620" loading="lazy" decoding="async">
+      <img src="{{BASE}}/assets/fotos/consultorio-grande.webp" alt="Consultorio luminoso con mesa, sillas y estantes con juegos" width="1920" height="1280" loading="lazy" decoding="async">
+    </div>
+  </div>
+</section>
+
+<section id="convenios" aria-label="Convenios" class="seccion convenios-banda">
+  <div class="contenedor">
+    <div class="reveal" style="display: flex; flex-direction: column; gap: 18px; max-width: 760px; margin-bottom: 56px;">
+      <span class="eyebrow">{{convenios_eyebrow}}</span>
+      <h2 class="titular titular-l">{{convenios_title}}</h2>
+      <p class="bajada">{{convenios_subtitle}}</p>
+    </div>
+    <div class="convenios-lista reveal">
 {{CONVENIOS_PILLS}}
     </div>
-  </div>
-</section>
-
-<section id="clinica" aria-label="Conocé la clínica" style="width: 100%; background: #FFFFFF;">
-  <div style="max-width: 1200px; margin: 0 auto; padding: 80px 32px;">
-    <div style="max-width: 640px; margin: 0 0 40px; display: flex; flex-direction: column; gap: 12px;">
-      <span style="font-size: 13px; font-weight: 700; letter-spacing: 2px; text-transform: uppercase; color: #8A5240;">Conocé la clínica</span>
-      <h2 style="margin: 0; font-size: 30px; font-weight: 700; color: #2E2B15;">Grandes historias empiezan con pequeños trazos</h2>
-    </div>
-    <div class="fotos-grid" style="display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px;">
-      <img src="{{BASE}}/assets/fotos/logo-en-el-muro.webp" alt="Logo de Clínica Trazos en el muro, con la frase Grandes historias empiezan con pequeños trazos" width="960" height="720" loading="lazy" decoding="async" style="width: 100%; height: auto; border-radius: 16px; display: block;">
-      <img src="{{BASE}}/assets/fotos/sala-psicomotricidad.webp" alt="Sala de psicomotricidad con colchonetas y bloques de colores" width="960" height="720" loading="lazy" decoding="async" style="width: 100%; height: auto; border-radius: 16px; display: block;">
-      <img src="{{BASE}}/assets/fotos/consultorio.webp" alt="Consultorio con mesa, sillas, estantes con juegos y pizarra" width="960" height="720" loading="lazy" decoding="async" style="width: 100%; height: auto; border-radius: 16px; display: block;">
-      <img src="{{BASE}}/assets/fotos/material-de-trabajo.webp" alt="Rompecabezas de madera y material didáctico sobre una mesa" width="960" height="720" loading="lazy" decoding="async" style="width: 100%; height: auto; border-radius: 16px; display: block;">
+    <div style="margin-top: 48px;">
+      <a href="{{BASE}}/convenios/" class="enlace-flecha">Ayudas Extraordinarias de BPS: cómo funcionan</a>
     </div>
   </div>
 </section>
 
-{{BLOG_INICIO_ABRE}}<section id="novedades" aria-label="Blog" style="width: 100%; background: #FFFFFF;">
-  <div style="max-width: 1200px; margin: 0 auto; padding: 96px 32px;">
+{{BLOG_INICIO_ABRE}}<section id="novedades" aria-label="Blog" class="seccion">
+  <div class="contenedor">
     <div style="display: flex; justify-content: space-between; align-items: flex-end; margin-bottom: 40px; gap: 24px; flex-wrap: wrap;">
       <div style="display: flex; flex-direction: column; gap: 12px;">
-        <span style="font-size: 13px; font-weight: 700; letter-spacing: 2px; text-transform: uppercase; color: #8A5240;">{{novedades_eyebrow}}</span>
-        <h2 style="margin: 0; font-size: 30px; font-weight: 700; color: #2E2B15;">{{novedades_title}}</h2>
+        <span class="eyebrow">{{novedades_eyebrow}}</span>
+        <h2 class="titular titular-m">{{novedades_title}}</h2>
       </div>
-      <a href="{{BASE}}/blog/" class="text-link" style="font-size: 15px; font-weight: 600; color: #69662C;">{{novedades_ver_todas}}</a>
+      <a href="{{BASE}}/blog/" class="enlace-flecha">Ver todos los artículos</a>
     </div>
     <div class="novedades-grid" style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px;">
 {{NOVEDADES_CARDS}}

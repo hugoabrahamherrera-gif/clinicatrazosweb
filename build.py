@@ -300,7 +300,7 @@ def contacto_items(ct, oscuro=True):
         if href:
             texto = f'<a href="{href}" style="color: {color}; text-decoration: underline; text-underline-offset: 3px;">{texto}</a>'
         filas.append(f'''        <div style="display: flex; align-items: center; gap: 14px;">
-          <svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#F09367" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">{CONTACT_ICONS[clave]}</svg>
+          <svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#8A5240" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">{CONTACT_ICONS[clave]}</svg>
           <span style="font-size: 15px; color: {color};">{texto}</span>
         </div>''')
     return "\n".join(filas)
@@ -365,8 +365,8 @@ def contacto_bloque(c, en_pagina_contacto=False):
     if en_pagina_contacto:
         # La página ya tiene su H1 "Contacto": sin la etiqueta repetida y con menos aire arriba.
         b = re.sub(r'\s*<span[^>]*>' + re.escape(ct["eyebrow"]) + r'</span>', "", b, count=1)
-        b = b.replace("padding: 96px 32px;", "padding: 56px 32px 96px;", 1)
-    b = b.replace("{{CONTACTO_ITEMS}}", contacto_items(ct))
+        b = b.replace("padding: 120px 32px;", "padding: 64px 32px 120px;", 1)
+    b = b.replace("{{CONTACTO_ITEMS}}", contacto_items(ct, oscuro=False))
     return b.replace("{{contacto_mapa_embed_url}}", f"https://www.google.com/maps?cid={ct['maps_cid']}&amp;output=embed")
 
 
@@ -375,22 +375,23 @@ def contacto_bloque(c, en_pagina_contacto=False):
 def build_servicios_cards(items, base):
     cards = []
     for item in items:
-        cards.append(f'''      <a href="{base}/{item["pagina"]}/" class="card-link" style="background: #FBF9F4; border: 1px solid #EDE7D8; border-radius: 20px; padding: 32px; display: flex; flex-direction: column; gap: 16px; color: inherit;">
-        <div aria-hidden="true" style="width: 56px; height: 56px; border-radius: 16px; background: {item["bg"]}; display: flex; align-items: center; justify-content: center; color: {item["fg"]};">
-          {ICONS.get(item["icon"], "")}
+        cards.append(f'''      <article class="tile reveal" style="background: {item["bg"]};">
+        <div class="tile-icono" aria-hidden="true" style="color: {item["fg"]};">{ICONS.get(item["icon"], "")}</div>
+        <h3>{item["title"]}</h3>
+        <p>{item["desc"]}</p>
+        <div class="tile-acciones">
+          <a href="{base}/{item["pagina"]}/" class="boton" aria-label="Más información sobre {item["title"]}">Más información</a>
+          <a href="{base}/contacto/" class="enlace-flecha" style="color: var(--tinta);">Agendar</a>
         </div>
-        <h3 style="margin: 0; font-size: 19px; font-weight: 600; color: #2E2B15;">{item["title"]}</h3>
-        <p style="margin: 0; font-size: 15px; line-height: 1.6; color: #4A4736;">{item["desc"]}</p>
-        <span style="margin-top: auto; font-size: 14px; font-weight: 600; color: #69662C;">{item["title"]} en Rivera →</span>
-      </a>
+      </article>
 ''')
     return "\n".join(cards)
 
 
 def build_convenios_pills(items):
-    return "\n".join(f'''      <div style="background: #FFFFFF; border: 1.5px solid #69662C; border-radius: 999px; padding: 14px 22px; display: flex; align-items: center; gap: 10px;">
-        <div aria-hidden="true" style="width: 8px; height: 8px; border-radius: 50%; background: {item["color"]}; flex-shrink: 0;"></div>
-        <span style="font-size: 14px; font-weight: 600; color: #2E2B15;">{item["label"]}</span>
+    return "\n".join(f'''      <div class="convenio">
+        <i aria-hidden="true" style="background: {item["color"]};"></i>
+        <span>{item["label"]}</span>
       </div>''' for item in items)
 
 
@@ -425,43 +426,43 @@ def tarjeta_post(p, base):
 # ---------------------------------------------------------------- Páginas interiores
 
 def cabecera_interior(eyebrow, h1, intro, migas, base):
-    miga_html = " <span aria-hidden=\"true\">/</span> ".join(
-        f'<a href="{base}{ruta}" style="color: #6B5A40;">{html.escape(n)}</a>' if i < len(migas) - 1
+    miga_html = " <span aria-hidden=\"true\">›</span> ".join(
+        f'<a href="{base}{ruta}" style="color: var(--suave);">{html.escape(n)}</a>' if i < len(migas) - 1
         else f'<span aria-current="page">{html.escape(n)}</span>'
         for i, (n, ruta) in enumerate(migas))
-    return f'''<section style="width: 100%; background: #F3EFE2;">
-  <div style="max-width: 1200px; margin: 0 auto; padding: 40px 32px 64px;">
-    <nav aria-label="Ruta de navegación" style="font-size: 14px; color: #6B5A40; margin-bottom: 32px;">{miga_html}</nav>
-    <div style="max-width: 780px; display: flex; flex-direction: column; gap: 16px;">
-      <span style="font-size: 13px; font-weight: 700; letter-spacing: 2px; text-transform: uppercase; color: #8A5240;">{html.escape(eyebrow)}</span>
-      <h1 style="margin: 0; font-size: 44px; line-height: 1.15; font-weight: 700; color: #2E2B15;">{html.escape(h1)}</h1>
-      {f'<p style="margin: 0; font-size: 19px; line-height: 1.6; color: #4A4736;">{intro}</p>' if intro else ''}
+    return f'''<section style="width: 100%; background: var(--papel); border-bottom: 1px solid var(--linea);">
+  <div class="cabecera-interior" style="max-width: 1200px; margin: 0 auto; padding: 28px 32px 80px;">
+    <nav aria-label="Ruta de navegación" style="font-size: 13px; color: var(--suave); margin-bottom: 64px;">{miga_html}</nav>
+    <div style="max-width: 860px; display: flex; flex-direction: column; gap: 20px;">
+      <span class="eyebrow">{html.escape(eyebrow)}</span>
+      <h1 class="titular titular-l">{html.escape(h1)}</h1>
+      {f'<p class="bajada" style="max-width: 720px;">{intro}</p>' if intro else ''}
     </div>
   </div>
 </section>'''
 
 
 def aside_cta(c, base, texto_extra=""):
-    return f'''<aside class="aside-cta" style="background: #69662C; border-radius: 20px; padding: 32px; display: flex; flex-direction: column; gap: 14px; color: #FFFFFF;">
-      <h2 style="margin: 0; font-size: 20px; font-weight: 600; color: #FFFFFF;">¿Querés hacer una consulta?</h2>
-      <p style="margin: 0; font-size: 15px; line-height: 1.6; color: #E4E4D5;">Te orientamos según la edad y la situación de cada persona. {texto_extra}</p>
-      <a href="{base}/contacto/" class="btn btn-solid-inverse" style="background: #FFFFFF; color: #69662C; padding: 12px 20px; border-radius: 999px; font-weight: 600; font-size: 14px; align-self: flex-start;">{c["cta_header"]}</a>
-      <p style="margin: 8px 0 0; font-size: 13px; line-height: 1.6; color: #E4E4D5;">{html.escape(c["contacto"]["direccion"])}<br>{html.escape(c["contacto"]["horario"])}</p>
+    return f'''<aside class="aside-cta" style="background: var(--noche); border-radius: 24px; padding: 36px 32px; display: flex; flex-direction: column; gap: 16px; color: #FFFFFF;">
+      <h2 style="margin: 0; font-size: 26px; line-height: 1.15; color: #FFFFFF;">¿Querés hacer una consulta?</h2>
+      <p style="margin: 0; font-size: 15px; line-height: 1.6; color: #CFCBB6;">Te orientamos según la edad y la situación de cada persona. {texto_extra}</p>
+      <a href="{base}/contacto/" class="boton boton-claro" style="align-self: flex-start; font-size: 15px; padding: 12px 22px;">{c["cta_header"]}</a>
+      <p style="margin: 8px 0 0; font-size: 13px; line-height: 1.6; color: #BDB9A3;">{html.escape(c["contacto"]["direccion"])}<br>{html.escape(c["contacto"]["horario"])}</p>
     </aside>'''
 
 
 def cuerpo_con_aside(prosa_html, aside_html, extra_abajo=""):
     if not aside_html:
-        return f'''<section style="width: 100%; background: #FFFFFF;">
-  <div style="max-width: 1200px; margin: 0 auto; padding: 72px 32px;">
+        return f'''<section style="width: 100%; background: var(--papel);">
+  <div class="articulo-grid" style="max-width: 1200px; margin: 0 auto; padding: 80px 32px;">
     <div class="prose" style="max-width: 760px;">
 {prosa_html}
     </div>
   </div>
 {extra_abajo}
 </section>'''
-    return f'''<section style="width: 100%; background: #FFFFFF;">
-  <div class="articulo-grid" style="max-width: 1200px; margin: 0 auto; padding: 72px 32px; display: grid; grid-template-columns: minmax(0, 1fr) 320px; gap: 64px; align-items: start;">
+    return f'''<section style="width: 100%; background: var(--papel);">
+  <div class="articulo-grid" style="max-width: 1200px; margin: 0 auto; padding: 80px 32px; display: grid; grid-template-columns: minmax(0, 1fr) 340px; gap: 80px; align-items: start;">
     <div class="prose" style="max-width: 720px;">
 {prosa_html}
     </div>
@@ -565,15 +566,16 @@ def main():
 
     # ---- Servicios (índice de especialidades)
     migas_serv = [("Inicio", "/"), ("Servicios", "/servicios/")]
-    cuerpo_serv = f'''<section style="width: 100%; background: #FFFFFF;">
-  <div style="max-width: 1200px; margin: 0 auto; padding: 72px 32px;">
-    <h2 style="margin: 0 0 32px; font-size: 30px; font-weight: 700; color: #2E2B15;">{c["servicios"]["title"]}</h2>
-    <div class="servicios-grid" style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px;">
+    cuerpo_serv = f'''<section class="seccion" style="padding-top: 72px;">
+  <div class="contenedor">
+    <div class="tiles">
 {build_servicios_cards(servicios, base)}
-      <div style="background: #69662C; border-radius: 20px; padding: 32px; display: flex; flex-direction: column; gap: 16px; justify-content: center;">
-        <h3 style="margin: 0; font-size: 19px; font-weight: 600; color: #FFFFFF;">{c["servicios"]["cta_title"]}</h3>
-        <p style="margin: 0; font-size: 15px; line-height: 1.6; color: #E4E4D5;">{c["servicios"]["cta_text"]}</p>
-        <a href="{base}/contacto/" class="btn btn-solid-inverse" style="background: #FFFFFF; color: #69662C; padding: 12px 20px; border-radius: 999px; font-weight: 600; font-size: 14px; align-self: flex-start;">{c["servicios"]["cta_button"]}</a>
+      <div class="tile tile-oscuro reveal">
+        <h3>{c["servicios"]["cta_title"]}</h3>
+        <p>{c["servicios"]["cta_text"]}</p>
+        <div class="tile-acciones">
+          <a href="{base}/contacto/" class="boton boton-claro">{c["servicios"]["cta_button"]}</a>
+        </div>
       </div>
     </div>
   </div>
@@ -604,12 +606,12 @@ def main():
         if serv:
             otros = "".join(f'<a href="{base}/{o["pagina"]}/">{o["title"]}</a>' for o in servicios if o["pagina"] != serv["pagina"])
             extra += f'''  <div style="max-width: 1200px; margin: 0 auto; padding: 0 32px 56px;">
-    <h2 style="font-size: 24px; color: #2E2B15; margin: 0 0 20px;">Otras especialidades del equipo</h2>
+    <h2 style="font-size: 30px; color: var(--tinta); margin: 0 0 24px;">Otras especialidades del equipo</h2>
     <div class="chips">{otros}</div>
   </div>'''
         if relacionados:
             extra += f'''  <div style="max-width: 1200px; margin: 0 auto; padding: 0 32px 72px;">
-    <h2 style="font-size: 24px; color: #2E2B15; margin: 0 0 24px;">Artículos relacionados</h2>
+    <h2 style="font-size: 30px; color: var(--tinta); margin: 0 0 24px;">Artículos relacionados</h2>
     <div class="novedades-grid" style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px;">
 {"".join(tarjeta_post(p, base) for p in relacionados)}
     </div>
@@ -689,7 +691,7 @@ def main():
         leer_mas = ""
         if afines:
             leer_mas = f'''  <div style="max-width: 1200px; margin: 0 auto; padding: 0 32px 72px;">
-    <h2 style="font-size: 24px; color: #2E2B15; margin: 0 0 24px;">Seguí leyendo</h2>
+    <h2 style="font-size: 30px; color: var(--tinta); margin: 0 0 24px;">Seguí leyendo</h2>
     <div class="novedades-grid" style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px;">
 {"".join(tarjeta_post(o, base) for o in afines)}
     </div>
