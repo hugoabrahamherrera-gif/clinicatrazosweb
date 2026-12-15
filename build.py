@@ -377,10 +377,10 @@ def build_servicios_cards(items, base):
     for item in items:
         cards.append(f'''      <article class="tile reveal" style="background: {item["bg"]};">
         <div class="tile-icono" aria-hidden="true" style="color: {item["fg"]};">{ICONS.get(item["icon"], "")}</div>
-        <h3>{item["title"]}</h3>
+        <h3><a href="{base}/{item["pagina"]}/" style="color: inherit;">{item["title"]}</a></h3>
         <p>{item["desc"]}</p>
         <div class="tile-acciones">
-          <a href="{base}/{item["pagina"]}/" class="boton" aria-label="Más información sobre {item["title"]}">Más información</a>
+          <a href="{base}/{item["pagina"]}/" class="boton" aria-label="{item["title"]} en Rivera: más información">Más información</a>
           <a href="{base}/contacto/" class="enlace-flecha" style="color: var(--tinta);">Agendar</a>
         </div>
       </article>
@@ -568,6 +568,7 @@ def main():
     migas_serv = [("Inicio", "/"), ("Servicios", "/servicios/")]
     cuerpo_serv = f'''<section class="seccion" style="padding-top: 72px;">
   <div class="contenedor">
+    <h2 class="titular titular-m" style="margin: 0 0 40px;">{c["servicios"]["title"]}</h2>
     <div class="tiles">
 {build_servicios_cards(servicios, base)}
       <div class="tile tile-oscuro reveal">
