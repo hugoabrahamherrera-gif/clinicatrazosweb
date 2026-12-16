@@ -8,8 +8,8 @@
     "_nota_blog": "En false no se publica ningún artículo. Pasar a true cuando un profesional los revise y volver a correr build.py."
   },
   "site_title": "Clínica Trazos",
-  "meta_tagline": "Psicomotricidad, Fonoaudiología, Psicopedagogía, Psicología y Nutrición en Rivera",
-  "meta_description": "Clínica en Rivera para niños, adolescentes y adultos: Psicomotricidad, Fonoaudiología, Psicopedagogía, Psicología y Nutrición.",
+  "meta_tagline": "Fonoaudiología, Psicomotricidad, Psicopedagogía, Psicología y Nutrición en Rivera",
+  "meta_description": "Fonoaudiología en Rivera para niños, adolescentes y adultos, junto a Psicomotricidad, Psicopedagogía, Psicología y Nutrición en un mismo equipo.",
   "footer_wordmark": "TRAZOS",
   "cta_header": "Agendar consulta",
   "nav": [
@@ -38,7 +38,7 @@
     "place": "Rivera",
     "badge": "Equipo interdisciplinario",
     "title": "Acompañamos a niños, adolescentes y adultos en Rivera, a su ritmo",
-    "subtitle": "Psicomotricidad, Fonoaudiología, Psicopedagogía, Psicología y Nutrición en un mismo equipo, junto a cada persona y su familia.",
+    "subtitle": "Fonoaudiología, Psicomotricidad, Psicopedagogía, Psicología y Nutrición en un mismo equipo, junto a cada persona y su familia.",
     "modalidad_presencial": "Atención presencial",
     "modalidad_online": "Online Particular",
     "cta_primary": "Agendar consulta",
@@ -50,20 +50,20 @@
     "title": "Un abordaje integral para cada etapa",
     "items": [
       {
-        "icon": "psicomotricidad",
-        "bg": "#FBE3D6",
-        "fg": "#B85C3E",
-        "title": "Psicomotricidad",
-        "desc": "Trabajamos el movimiento, el equilibrio y la coordinación en cada etapa de la vida.",
-        "pagina": "psicomotricidad-rivera"
-      },
-      {
         "icon": "fono",
         "bg": "#FCEFD2",
         "fg": "#8A6A1F",
         "title": "Fonoaudiología",
         "desc": "Trabajamos el lenguaje, el habla y la comunicación, desde la primera infancia hasta la adultez.",
         "pagina": "fonoaudiologia-rivera"
+      },
+      {
+        "icon": "psicomotricidad",
+        "bg": "#FBE3D6",
+        "fg": "#B85C3E",
+        "title": "Psicomotricidad",
+        "desc": "Trabajamos el movimiento, el equilibrio y la coordinación en cada etapa de la vida.",
+        "pagina": "psicomotricidad-rivera"
       },
       {
         "icon": "psicopedagogia",
@@ -177,5 +177,5 @@
   "footer": {
     "copyright": "© 2026 Clínica Trazos — Rivera, Uruguay"
   },
-  "seo_titulo_inicio": "Clínica Trazos | Terapias para niños y adultos en Rivera"
+  "seo_titulo_inicio": "Fonoaudiología y terapias en Rivera | Clínica Trazos"
 }

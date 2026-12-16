@@ -16,7 +16,7 @@ Clínica Trazos está en **Av. Sarandí 832, Rivera, Uruguay**. Atendemos a pers
 ## Cómo coordinar la primera consulta
 
 1. Contanos brevemente el motivo de consulta y la edad de quien se va a atender.
-2. Te orientamos sobre qué especialidad conviene para empezar: [psicomotricidad](/psicomotricidad-rivera/), [fonoaudiología](/fonoaudiologia-rivera/), [psicopedagogía](/psicopedagogia-rivera/), [psicología](/psicologia-infantil-rivera/) o [nutrición](/nutricion-rivera/).
+2. Te orientamos sobre qué especialidad conviene para empezar: [fonoaudiología](/fonoaudiologia-rivera/), [psicomotricidad](/psicomotricidad-rivera/), [psicopedagogía](/psicopedagogia-rivera/), [psicología](/psicologia-infantil-rivera/) o [nutrición](/nutricion-rivera/).
 3. Coordinamos día y horario, y te decimos qué traer: estudios previos, informes o la indicación médica, si la tenés.
 
 Si vas a usar un convenio, como las Ayudas Extraordinarias de BPS, mirá antes la página de [convenios](/convenios/): ahí explicamos el trámite paso a paso.

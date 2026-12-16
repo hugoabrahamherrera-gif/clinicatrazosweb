@@ -584,7 +584,7 @@ def main():
     archivos["servicios/index.html"] = pagina_completa(
         base_tpl, c, base, sitio_url, ruta="/servicios/",
         titulo=titulo_seo("Terapias y nutrición en Rivera"),
-        descripcion="Psicomotricidad, fonoaudiología, psicopedagogía, psicología y nutrición para niños, adolescentes y adultos en Rivera.",
+        descripcion="Fonoaudiología, psicomotricidad, psicopedagogía, psicología y nutrición para niños, adolescentes y adultos en Rivera.",
         contenido=cabecera_interior("Servicios", "Terapias y nutrición en Rivera", c["hero"]["subtitle"], migas_serv, base) + "\n" + cuerpo_serv,
         lds=[breadcrumb_ld(sitio_url, migas_serv), {
             "@context": "https://schema.org", "@type": "ItemList",
