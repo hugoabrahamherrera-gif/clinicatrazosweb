@@ -145,8 +145,12 @@
   .portada-acciones { display: flex; justify-content: center; align-items: center; gap: 28px; flex-wrap: wrap; margin-top: 36px; }
   .portada-modalidades { margin: 22px 0 0; font-size: 14px; color: var(--suave); }
   .portada-modalidades span + span::before { content: "·"; margin: 0 10px; color: var(--coral); }
-  .portada-foto { margin: 64px auto 0; max-width: 1360px; padding: 0 20px; }
-  .portada-foto img { display: block; width: 100%; height: clamp(320px, 52vw, 640px); object-fit: cover; border-radius: 28px; }
+  .portada-fotos { max-width: var(--ancho); margin: 64px auto 0; padding: 0 32px; display: grid; grid-template-columns: 1.55fr 1fr; grid-template-rows: 1fr 1fr; gap: 16px; height: clamp(380px, 42vw, 540px); text-align: left; }
+  .foto-epigrafe { position: relative; margin: 0; overflow: hidden; border-radius: 24px; background: var(--gris); }
+  .foto-epigrafe img { display: block; width: 100%; height: 100%; object-fit: cover; }
+  .foto-principal { grid-row: span 2; }
+  .foto-principal img { object-position: 50% 40%; }
+  .foto-epigrafe figcaption { position: absolute; left: 14px; bottom: 14px; background: rgba(251,250,247,0.92); -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px); color: var(--tinta); font-size: 13px; font-weight: 500; padding: 7px 14px; border-radius: 999px; }
 
   .datos { border-top: 1px solid var(--linea); border-bottom: 1px solid var(--linea); margin-top: 96px; }
   .datos-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); }
@@ -230,8 +234,10 @@
     footer { padding-bottom: 72px; }
     .aside-cta { position: static; }
     .portada { padding-top: 56px; }
-    .portada-foto { padding: 0 12px; margin-top: 44px; }
-    .portada-foto img { border-radius: 20px; }
+    .portada-fotos { padding: 0 12px; margin-top: 44px; grid-template-columns: 1fr 1fr; grid-template-rows: 250px 170px; height: auto; gap: 10px; }
+    .foto-principal { grid-row: auto; grid-column: span 2; }
+    .foto-epigrafe { border-radius: 18px; }
+    .foto-epigrafe figcaption { left: 10px; bottom: 10px; font-size: 12px; padding: 6px 11px; }
     .datos { margin-top: 64px; }
     .dato { padding: 28px 16px; }
     .seccion { padding: 80px 0; }
@@ -413,8 +419,19 @@
     </div>
     <p class="portada-modalidades"><span>Rivera, Uruguay</span><span>Atención presencial</span><span>Online: psicología y nutrición</span></p>
   </div>
-  <div class="portada-foto">
-    <img src="/clinicatrazosweb/assets/fotos/sala-grande.webp" alt="Sala de psicomotricidad de Clínica Trazos con colchonetas y bloques de colores" width="1920" height="1280" fetchpriority="high" decoding="async">
+  <div class="portada-fotos">
+    <figure class="foto-epigrafe foto-principal">
+      <img src="/clinicatrazosweb/assets/fotos/frente-clinica.webp" alt="Frente de Clínica Trazos en Av. Sarandí 832, Rivera, con el cartel y la lista de especialidades" width="1600" height="1200" fetchpriority="high" decoding="async">
+      <figcaption>Nuestra casa: Av. Sarandí 832, Rivera</figcaption>
+    </figure>
+    <figure class="foto-epigrafe reveal">
+      <img src="/clinicatrazosweb/assets/fotos/sala-psicomotricidad-completa.webp" alt="Sala de psicomotricidad con bloques de goma espuma, colchonetas y una mesa con sillas para niños" width="1600" height="1200" loading="lazy" decoding="async">
+      <figcaption>Psicomotricidad</figcaption>
+    </figure>
+    <figure class="foto-epigrafe reveal">
+      <img src="/clinicatrazosweb/assets/fotos/consultorio-luminoso.webp" alt="Consultorio luminoso con mesa de trabajo, estantes con juegos y salida al patio" width="1600" height="1200" loading="lazy" decoding="async">
+      <figcaption>Consultorios</figcaption>
+    </figure>
   </div>
 </section>
 
