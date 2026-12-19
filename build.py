@@ -447,7 +447,7 @@ def cabecera_interior(eyebrow, h1, intro, migas, base):
 def aside_cta(c, base, texto_extra=""):
     return f'''<aside class="aside-cta" style="background: var(--noche); border-radius: 24px; padding: 36px 32px; display: flex; flex-direction: column; gap: 16px; color: #FFFFFF;">
       <h2 style="margin: 0; font-size: 26px; line-height: 1.15; color: #FFFFFF;">¿Querés hacer una consulta?</h2>
-      <p style="margin: 0; font-size: 15px; line-height: 1.6; color: #CFCBB6;">Te orientamos según la edad y la situación de cada persona. {texto_extra}</p>
+      <p style="margin: 0; font-size: 15px; line-height: 1.6; color: #CFCBB6;">Te orientamos en una entrevista sin costo, según la edad y la situación de cada persona. {texto_extra}</p>
       <a href="{base}/contacto/" class="boton boton-claro" style="align-self: flex-start; font-size: 15px; padding: 12px 22px;">{c["cta_header"]}</a>
       <p style="margin: 8px 0 0; font-size: 13px; line-height: 1.6; color: #BDB9A3;">{html.escape(c["contacto"]["direccion"])}<br>{html.escape(c["contacto"]["horario"])}</p>
     </aside>'''
