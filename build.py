@@ -218,6 +218,8 @@ def clinica_ld(c, sitio_url, servicios):
         "@type": "MedicalClinic",
         "@id": sitio_url + "/#clinica",
         "name": c["site_title"],
+        "alternateName": c.get("nombres_alternativos", []),
+        "keywords": ", ".join(c.get("palabras_clave", [])),
         "description": c["meta_description"],
         "url": sitio_url + "/",
         "logo": sitio_url + "/assets/logo-444.png",

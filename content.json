@@ -1,15 +1,26 @@
 {
   "sitio": {
     "url": "https://clinicatrazos.com.uy",
-    "revision": "2026-11-01",
+    "revision": "2026-12-19",
     "_nota_revision": "Fecha de la última revisión real de las páginas: se usa en el sitemap. Cambiarla solo cuando el contenido cambie de verdad.",
     "_nota": "Cuando haya dominio propio, cambiar solo esta URL (ej. https://clinicatrazos.com.uy) y volver a correr build.py",
     "blog_activo": false,
     "_nota_blog": "En false no se publica ningún artículo. Pasar a true cuando un profesional los revise y volver a correr build.py."
   },
   "site_title": "Clínica Trazos",
+  "nombres_alternativos": [
+    "Clínica Interdisciplinaria Trazos",
+    "Centro Interdisciplinario Trazos"
+  ],
+  "palabras_clave": [
+    "clínica interdisciplinaria",
+    "clínica multidisciplinaria",
+    "centro interdisciplinario",
+    "centro multidisciplinario",
+    "Rivera"
+  ],
   "meta_tagline": "Fonoaudiología, Psicomotricidad, Psicopedagogía, Psicología y Nutrición en Rivera",
-  "meta_description": "Fonoaudiología en Rivera para niños, adolescentes y adultos, junto a Psicomotricidad, Psicopedagogía, Psicología y Nutrición en un mismo equipo.",
+  "meta_description": "Clínica interdisciplinaria en Rivera: Fonoaudiología para niños, adolescentes y adultos, con Psicomotricidad, Psicopedagogía, Psicología y Nutrición.",
   "footer_wordmark": "TRAZOS",
   "cta_header": "Agendar consulta",
   "nav": [
@@ -175,7 +186,7 @@
     ]
   },
   "footer": {
-    "copyright": "© 2026 Clínica Trazos — Rivera, Uruguay"
+    "copyright": "© 2026 Clínica Trazos — Centro interdisciplinario y multidisciplinario en Rivera, Uruguay"
   },
-  "seo_titulo_inicio": "Fonoaudiología y terapias en Rivera | Clínica Trazos"
+  "seo_titulo_inicio": "Fonoaudiología en Rivera | Clínica interdisciplinaria Trazos"
 }
