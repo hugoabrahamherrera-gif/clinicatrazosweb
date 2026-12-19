@@ -30,7 +30,7 @@ Una evaluación no pone etiquetas: sirve para entender qué necesita el niño y 
 
 ### Entrevista y evaluación
 
-Empezamos con una entrevista con la familia y, si es posible, con información de la escuela. Luego evaluamos al niño con actividades y pruebas adecuadas a su edad y a su grado escolar.
+Empezamos con una entrevista inicial con la familia, sin costo, y, si es posible, con información de la escuela. Luego evaluamos al niño con actividades y pruebas adecuadas a su edad y a su grado escolar.
 
 ### Devolución
 

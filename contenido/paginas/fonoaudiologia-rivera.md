@@ -31,6 +31,10 @@ Si algo de esto te llama la atención, no hace falta esperar a "ver si se le pas
 
 ## Cómo trabajamos
 
+### Entrevista inicial sin costo
+
+Empezamos con una entrevista con la persona o su familia, sin costo, para conocer su historia y qué les preocupa.
+
 ### Evaluación del lenguaje y el habla
 
 Conversamos con la persona y su familia sobre su historia y hacemos una evaluación con pruebas adecuadas a la edad; con los niños, a través del juego. Si hace falta descartar un problema de audición, orientamos para hacer el estudio correspondiente.

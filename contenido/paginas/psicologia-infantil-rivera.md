@@ -29,9 +29,9 @@ No hace falta que la situación sea "grave" para consultar. Muchas veces una ori
 
 ## Cómo trabajamos
 
-### Primera entrevista
+### Entrevista inicial sin costo
 
-Con niños y adolescentes, el primer encuentro suele ser con madres, padres o referentes. Con adultos, es con la propia persona. Conocemos su historia, el motivo de consulta y cómo es su vida cotidiana.
+La entrevista inicial es sin costo. Con niños y adolescentes, el primer encuentro suele ser con madres, padres o referentes. Con adultos, es con la propia persona. Conocemos su historia, el motivo de consulta y cómo es su vida cotidiana.
 
 ### Evaluación y proceso
 

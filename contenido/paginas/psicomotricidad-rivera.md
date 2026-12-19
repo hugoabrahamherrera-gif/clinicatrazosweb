@@ -31,6 +31,10 @@ Estas señales no reemplazan una evaluación: sirven para saber cuándo vale la 
 
 ## Cómo es el tratamiento psicomotor
 
+### Entrevista inicial sin costo
+
+Empezamos con una entrevista con la persona o su familia, sin costo, para conocer su historia y qué les preocupa.
+
 ### Evaluación
 
 En los primeros encuentros observamos cómo la persona se mueve, cómo se vincula y cómo usa su cuerpo para expresarse. También conversamos con ella y su familia sobre su historia y su vida cotidiana.

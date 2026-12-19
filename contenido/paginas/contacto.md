@@ -13,7 +13,7 @@ intro:
 
 Clínica Trazos está en **Av. Sarandí 832, Rivera, Uruguay**. Atendemos a personas de Rivera y de localidades cercanas como Tranqueras, Minas de Corrales y Vichadero, y también de Santana do Livramento. [Psicología](/psicologia-infantil-rivera/) y [nutrición](/nutricion-rivera/) también atienden **online**, en modalidad particular.
 
-## Cómo coordinar la primera consulta
+## Cómo coordinar la entrevista inicial
 
 1. Contanos brevemente el motivo de consulta y la edad de quien se va a atender.
 2. Te orientamos sobre qué especialidad conviene para empezar: [fonoaudiología](/fonoaudiologia-rivera/), [psicomotricidad](/psicomotricidad-rivera/), [psicopedagogía](/psicopedagogia-rivera/), [psicología](/psicologia-infantil-rivera/) o [nutrición](/nutricion-rivera/).
@@ -21,11 +21,15 @@ Clínica Trazos está en **Av. Sarandí 832, Rivera, Uruguay**. Atendemos a pers
 
 Si vas a usar un convenio, como las Ayudas Extraordinarias de BPS, mirá antes la página de [convenios](/convenios/): ahí explicamos el trámite paso a paso.
 
-## Qué pasa en la primera consulta
+## Qué pasa en la entrevista inicial
 
-El primer encuentro suele ser una entrevista con la persona o su familia. Queremos conocer su historia, qué les preocupa y cómo es su día a día. A partir de ahí definimos si hace falta una evaluación y con qué profesional del equipo.
+El primer encuentro es una entrevista inicial **sin costo** con la persona o su familia. Queremos conocer su historia, qué les preocupa y cómo es su día a día. A partir de ahí definimos si hace falta una evaluación y con qué profesional del equipo.
 
 ## Preguntas frecuentes
+
+### ¿La primera consulta tiene costo?
+
+No. La entrevista inicial es sin costo. Es el espacio para conocernos, contarnos qué les preocupa y ver juntos con qué especialista conviene empezar.
 
 ### ¿Necesito una derivación médica para pedir una consulta?
 
