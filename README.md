@@ -1,7 +1,7 @@
 # Sitio web — Clínica Trazos
 
 Sitio estático multi-página, optimizado para Google (SEO), publicado con GitHub Pages en
-<https://hugoabrahamherrera-gif.github.io/clinicatrazosweb/>.
+<https://clinicatrazos.com.uy/>.
 
 El WordPress (`riveraclc.wordpress.com`) quedó como alternativa descartada: el plan gratuito no
 permite controlar los metadatos ni los datos estructurados que Google necesita.
@@ -18,8 +18,8 @@ permite controlar los metadatos ni los datos estructurados que Google necesita.
 3. Leé los avisos que imprime: te dice qué datos faltan o qué títulos son demasiado largos.
 4. Commit y push. GitHub Pages publica en uno o dos minutos.
 
-Para ver el sitio en tu compu antes de publicar: `cd ~/Desktop && python3 -m http.server 8765` y
-abrí <http://localhost:8765/clinicatrazosweb/>.
+Para ver el sitio en tu compu antes de publicar: `cd ~/Desktop/clinicatrazosweb && python3 -m http.server 8765`
+y abrí <http://localhost:8765/>.
 
 ### El blog
 

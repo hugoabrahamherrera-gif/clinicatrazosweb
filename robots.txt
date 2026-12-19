@@ -1,7 +1,7 @@
 User-agent: *
 Allow: /
-Disallow: /clinicatrazosweb/contenido/
-Disallow: /clinicatrazosweb/plantillas/
-Disallow: /clinicatrazosweb/mockup/
+Disallow: /contenido/
+Disallow: /plantillas/
+Disallow: /mockup/
 
-Sitemap: https://hugoabrahamherrera-gif.github.io/clinicatrazosweb/sitemap.xml
+Sitemap: https://clinicatrazos.com.uy/sitemap.xml

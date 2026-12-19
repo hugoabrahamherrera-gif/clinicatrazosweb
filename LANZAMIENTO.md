@@ -9,7 +9,7 @@ es lo que más pesa para aparecer en Google Maps y en las búsquedas locales.
 **El sitio ya es público** en la dirección de github.io, aunque Google todavía no lo muestra para "Clínica Trazos". Hoy publicar = `git push` de `main`.
 
 1. [ ] **Publicidad en salud (Ley 18.211 art. 20, Decreto 272/011).** Sin autorización previa del MSP, la publicidad se limita a datos identificatorios, títulos y especialidades registrados ante el MSP. Lo que exceda eso requiere autorización; las infracciones van de 30 a 500 UR y el MSP puede suspender la publicidad. Consultar con el asesor o el MSP si los textos de servicios y el blog entran en esa autorización. No es asesoramiento legal.
-2. [ ] **Dominio propio antes de lanzar** (`clinicatrazos.com.uy` no tenía DNS el 2026-11-01; confirmar en nic.uy). Sin dominio, `robots.txt` no funciona: Google solo lo lee en la raíz.
+2. [x] **Dominio propio:** `clinicatrazos.com.uy` (comprado en nic.com.uy de ANTEL el 2026-12-19; DNS en el panel de ANTEL: `@` → 4 registros A de GitHub Pages, `www` → CNAME `hugoabrahamherrera-gif.github.io.`). `clinicatrazos.uy`, `fonoaudiologia.com.uy` y `clinicainterdisciplinaria.com.uy` redirigen al principal.
 3. [x] **Teléfono, WhatsApp y horario** cargados el 2026-11-01.
 4. [ ] **Blog en pausa** (`sitio.blog_activo: false`): publicar recién tras la revisión profesional de los artículos, con `revisado_por:` en cada uno (nombre y título registrado).
 5. [ ] **Página de equipo** con nombres y títulos, con consentimiento de cada profesional.
