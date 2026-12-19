@@ -9,7 +9,7 @@ h1: Política de privacidad
 intro: Cuidamos los datos de quienes se atienden en la clínica con el mismo criterio con que cuidamos su tratamiento. Acá explicamos qué datos usamos y para qué.
 ---
 
-Última actualización: 14 de noviembre de 2026.
+Última actualización: 19 de diciembre de 2026.
 
 ## Quién es responsable de tus datos
 
@@ -19,9 +19,10 @@ Tratamos los datos personales de acuerdo con la Ley N.º 18.331 de Protección d
 
 ## Este sitio web
 
-Este sitio es informativo. No tiene registro de usuarios, no usa cookies propias ni herramientas de análisis de visitas.
+Este sitio es informativo. No tiene registro de usuarios ni cookies propias.
 
 - **Formulario de contacto:** lo que escribís no se guarda en el sitio. Al enviarlo se abre WhatsApp o tu programa de correo con el mensaje ya escrito, y sos vos quien lo envía a la clínica.
+- **Medición de visitas:** usamos Microsoft Clarity para saber qué páginas se visitan y cómo se recorren (clics, desplazamiento, tipo de dispositivo), y así mejorar el sitio. Clarity usa cookies y no registra lo que escribís: el texto de las páginas y el formulario de contacto quedan ocultos. Microsoft trata estos datos según su [declaración de privacidad](https://privacy.microsoft.com/es-es/privacystatement).
 - **Mapa:** la página de contacto muestra un mapa de Google Maps. Al cargarlo, Google puede recibir datos técnicos de tu navegador según su propia política de privacidad.
 
 ## Datos de pacientes y familias
