@@ -352,7 +352,7 @@ def footer_contacto(ct):
 
 
 def pagina_completa(base_tpl, c, base, sitio_url, *, ruta, titulo, descripcion, contenido,
-                    lds, og_tipo="website", nav_actual="", robots="index, follow"):
+                    lds, og_tipo="website", nav_actual="", robots="index, follow", con_canonica=True):
     tokens = {
         "titulo": html.escape(titulo),
         "descripcion": html.escape(descripcion),
@@ -367,7 +367,7 @@ def pagina_completa(base_tpl, c, base, sitio_url, *, ruta, titulo, descripcion, 
         "footer_copyright": c["footer"]["copyright"],
         "contacto_direccion": html.escape(c["contacto"]["direccion"]),
     }
-    out = base_tpl
+    out = base_tpl if con_canonica else base_tpl.replace('<link rel="canonical" href="{{url_canonica}}">\n', "")
     out = out.replace("{{CONTENIDO}}", contenido)
     out = out.replace("{{JSONLD}}", "\n".join(jsonld(x) for x in lds))
     out = out.replace("{{NAV_LINKS}}", build_nav(c["nav"], base, nav_actual, c["servicios"]["items"]))
@@ -770,7 +770,8 @@ def main():
                                      [("Inicio", "/"), ("Página no encontrada", "/404.html")], base)
     archivos["404.html"] = pagina_completa(
         base_tpl, c, base, sitio_url, ruta="/404.html", titulo="Página no encontrada | Clínica Trazos",
-        descripcion=c["meta_description"], contenido=contenido404, lds=[], robots="noindex, follow")
+        descripcion="La página que buscás no existe o cambió de lugar. Volvé al inicio de Clínica Trazos o escribinos.",
+        contenido=contenido404, lds=[], robots="noindex, follow", con_canonica=False)
 
     # ---- sitemap.xml y robots.txt
     urls = "\n".join(f"  <url><loc>{sitio_url}{r}</loc><lastmod>{f.isoformat()}</lastmod></url>" for r, f in sitemap)

@@ -1,7 +1,7 @@
 ---
 title: Ayudas Extraordinarias BPS en Rivera | Clínica Trazos
 slug: convenios
-description: Ayudas Extraordinarias de BPS (AYEX) en Rivera: qué son, quién accede y el trámite paso a paso. Convenios: particular, BPS, Tutela Social Policial y Tutela Militar.
+description: Ayudas Extraordinarias de BPS (AYEX) en Rivera: qué son, quién accede y el trámite. Convenios: Particular, BPS, Tutela Social Policial y Tutela Militar.
 keyword: ayudas extraordinarias BPS Rivera
 eyebrow: Convenios
 miga: Convenios y BPS

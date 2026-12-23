@@ -1,7 +1,7 @@
 ---
 title: Psicóloga en Rivera: niños y adultos | Clínica Trazos
 slug: psicologia-infantil-rivera
-description: Psicología en Rivera para niños, adolescentes y adultos: emociones, conducta, ansiedad y vínculos, con orientación a las familias. Presencial y online particular.
+description: Psicología en Rivera para niños, adolescentes y adultos: emociones, conducta, ansiedad, vínculos y orientación a las familias. Presencial y online particular.
 keyword: psicóloga Rivera
 eyebrow: Psicología
 miga: Psicología
