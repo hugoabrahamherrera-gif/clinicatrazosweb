@@ -1,0 +1,4 @@
+Contact: mailto:clinicatrazos@gmail.com
+Expires: 2027-12-23T00:00:00Z
+Preferred-Languages: es, pt
+Canonical: https://clinicatrazos.com.uy/.well-known/security.txt

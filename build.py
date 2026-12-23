@@ -10,7 +10,7 @@ Genera el sitio completo de Clínica Trazos (multi-página, con SEO) a partir de
 
 Salida (lo que publica GitHub Pages):
   index.html, <slug>/index.html, blog/index.html, blog/<slug>/index.html,
-  404.html, sitemap.xml, robots.txt
+  404.html, sitemap.xml, robots.txt, .well-known/security.txt
 
 Uso:
   python3 build.py             genera el sitio
@@ -18,7 +18,9 @@ Uso:
 
 Sin dependencias: Python 3 puro.
 """
+import base64
 import datetime as dt
+import hashlib
 import html
 import json
 import re
@@ -56,6 +58,37 @@ CONTACT_ICONS = {
 }
 
 AVISOS = []
+
+# Lista cerrada de orígenes externos. Si se agrega un servicio de terceros (otro script, un video
+# embebido, otra analítica), hay que sumarlo acá o el navegador lo bloquea.
+ORIGENES_CLARITY = "https://*.clarity.ms https://c.bing.com"
+SCRIPT_EN_LINEA = re.compile(r"<script>(.*?)</script>", re.S)
+
+
+def politica_seguridad(pagina):
+    hashes = sorted({
+        "'sha256-" + base64.b64encode(hashlib.sha256(js.encode("utf-8")).digest()).decode() + "'"
+        for js in SCRIPT_EN_LINEA.findall(pagina)
+    })
+    return "; ".join([
+        "default-src 'self'",
+        f"script-src 'self' {' '.join(hashes)} {ORIGENES_CLARITY}",
+        "style-src 'self' 'unsafe-inline'",
+        f"img-src 'self' data: {ORIGENES_CLARITY}",
+        "font-src 'self'",
+        f"connect-src 'self' {ORIGENES_CLARITY}",
+        "frame-src https://www.google.com",
+        "object-src 'none'",
+        "base-uri 'self'",
+        "form-action 'self'",
+        "upgrade-insecure-requests",
+    ])
+
+
+def security_txt(sitio_url):
+    vence = (dt.datetime.now(dt.timezone.utc) + dt.timedelta(days=365)).strftime("%Y-%m-%dT00:00:00Z")
+    return (f"Contact: mailto:clinicatrazos@gmail.com\nExpires: {vence}\n"
+            f"Preferred-Languages: es, pt\nCanonical: {sitio_url}/.well-known/security.txt\n")
 
 
 def es_dato_pendiente(valor):
@@ -348,7 +381,8 @@ def pagina_completa(base_tpl, c, base, sitio_url, *, ruta, titulo, descripcion, 
     for k, v in tokens.items():
         out = out.replace("{{" + k + "}}", v)
     out = out.replace("{{BASE}}", base)
-    return out
+    # Va al final: los hashes tienen que coincidir byte a byte con los scripts ya armados.
+    return out.replace("{{CSP}}", politica_seguridad(out))
 
 
 def contacto_bloque(c, en_pagina_contacto=False):
@@ -742,6 +776,7 @@ def main():
     urls = "\n".join(f"  <url><loc>{sitio_url}{r}</loc><lastmod>{f.isoformat()}</lastmod></url>" for r, f in sitemap)
     archivos["sitemap.xml"] = f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n{urls}\n</urlset>\n'
     archivos["robots.txt"] = f"User-agent: *\nAllow: /\nDisallow: {base}/contenido/\nDisallow: {base}/plantillas/\nDisallow: {base}/mockup/\n\nSitemap: {sitio_url}/sitemap.xml\n"
+    archivos[".well-known/security.txt"] = security_txt(sitio_url)
 
     # ---- Escribir (borrando primero lo generado en el build anterior)
     previas = json.loads(GENERADAS_REGISTRO.read_text()) if GENERADAS_REGISTRO.exists() else []

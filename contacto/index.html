@@ -1,8 +1,10 @@
 <!doctype html>
 <html lang="es-UY">
 <head>
-<script>document.documentElement.classList.add("js")</script>
 <meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-7U61WD7haC3kd3BFo1ozCfln92/7OBRhiPiTIe1c0RA=' 'sha256-9hOXxwid3Uo1kTWKNtTWn7aFS3rPKzjRzoZbbSSFA+0=' 'sha256-qOhFsq0QMV2REqNwk5hGH5bZE9SkX6gt6yeyKdYPv+U=' https://*.clarity.ms https://c.bing.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://*.clarity.ms https://c.bing.com; font-src 'self'; connect-src 'self' https://*.clarity.ms https://c.bing.com; frame-src https://www.google.com; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<script>document.documentElement.classList.add("js")</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Contacto y ubicación | Clínica Trazos, Rivera</title>
 <meta name="description" content="Clínica Trazos: Av. Sarandí 832, Rivera. Teléfono +598 92 722 229. Lunes a viernes de 15:00 a 20:00 y sábados de 09:00 a 14:00. Coordiná tu consulta.">
@@ -515,7 +517,7 @@
       <a href="https://maps.app.goo.gl/6fPW8oLh4Gzxbpjo7" target="_blank" rel="noopener" class="enlace-flecha">Cómo llegar en Google Maps</a>
 
       <div style="border-radius: 20px; overflow: hidden; margin-top: 8px; line-height: 0;">
-        <iframe src="https://www.google.com/maps?cid=11742428712914722339&amp;output=embed" width="100%" height="220" style="border: 0; display: block;" allowfullscreen loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Ubicación de Clínica Trazos"></iframe>
+        <iframe src="https://www.google.com/maps?cid=11742428712914722339&amp;output=embed" width="100%" height="220" style="border: 0; display: block;" allowfullscreen loading="lazy" referrerpolicy="strict-origin-when-cross-origin" title="Ubicación de Clínica Trazos"></iframe>
       </div>
     </div>
 
@@ -524,27 +526,27 @@
 
       <div style="display: flex; flex-direction: column; gap: 6px;">
         <label for="nombre" style="font-size: 13px; font-weight: 600; color: #2E2B15;">Nombre</label>
-        <input id="nombre" name="Nombre" type="text" autocomplete="name" placeholder="Tu nombre" style="border: 1px solid #D9D3BE; border-radius: 12px; padding: 13px 15px; font-size: 16px; background: var(--papel); font-family: 'Poppins', sans-serif; color: #2E2B15;">
+        <input id="nombre" maxlength="100" name="Nombre" type="text" autocomplete="name" placeholder="Tu nombre" style="border: 1px solid #D9D3BE; border-radius: 12px; padding: 13px 15px; font-size: 16px; background: var(--papel); font-family: 'Poppins', sans-serif; color: #2E2B15;">
       </div>
 
       <div style="display: flex; flex-direction: column; gap: 6px;">
         <label for="email" style="font-size: 13px; font-weight: 600; color: #2E2B15;">Email</label>
-        <input id="email" name="Email" type="email" autocomplete="email" spellcheck="false" placeholder="tu@email.com" style="border: 1px solid #D9D3BE; border-radius: 12px; padding: 13px 15px; font-size: 16px; background: var(--papel); font-family: 'Poppins', sans-serif; color: #2E2B15;">
+        <input id="email" maxlength="120" name="Email" type="email" autocomplete="email" spellcheck="false" placeholder="tu@email.com" style="border: 1px solid #D9D3BE; border-radius: 12px; padding: 13px 15px; font-size: 16px; background: var(--papel); font-family: 'Poppins', sans-serif; color: #2E2B15;">
       </div>
 
       <div style="display: flex; flex-direction: column; gap: 6px;">
         <label for="telefono" style="font-size: 13px; font-weight: 600; color: #2E2B15;">Teléfono</label>
-        <input id="telefono" name="Teléfono" type="tel" autocomplete="tel" placeholder="+598" style="border: 1px solid #D9D3BE; border-radius: 12px; padding: 13px 15px; font-size: 16px; background: var(--papel); font-family: 'Poppins', sans-serif; color: #2E2B15;">
+        <input id="telefono" maxlength="30" name="Teléfono" type="tel" autocomplete="tel" placeholder="+598" style="border: 1px solid #D9D3BE; border-radius: 12px; padding: 13px 15px; font-size: 16px; background: var(--papel); font-family: 'Poppins', sans-serif; color: #2E2B15;">
       </div>
 
       <div style="display: flex; flex-direction: column; gap: 6px;">
         <label for="edad" style="font-size: 13px; font-weight: 600; color: #2E2B15;">Edad de quien se va a atender</label>
-        <input id="edad" name="Edad" type="text" inputmode="numeric" placeholder="Ej.: 5 años" style="border: 1px solid #D9D3BE; border-radius: 12px; padding: 13px 15px; font-size: 16px; background: var(--papel); font-family: 'Poppins', sans-serif; color: #2E2B15;">
+        <input id="edad" maxlength="20" name="Edad" type="text" inputmode="numeric" placeholder="Ej.: 5 años" style="border: 1px solid #D9D3BE; border-radius: 12px; padding: 13px 15px; font-size: 16px; background: var(--papel); font-family: 'Poppins', sans-serif; color: #2E2B15;">
       </div>
 
       <div style="display: flex; flex-direction: column; gap: 6px;">
         <label for="mensaje" style="font-size: 13px; font-weight: 600; color: #2E2B15;">Mensaje</label>
-        <textarea id="mensaje" name="Mensaje" rows="4" required placeholder="Contanos brevemente tu consulta" style="border: 1px solid #D9D3BE; border-radius: 12px; padding: 13px 15px; font-size: 16px; background: var(--papel); font-family: 'Poppins', sans-serif; color: #2E2B15; resize: none;"></textarea>
+        <textarea id="mensaje" maxlength="1500" name="Mensaje" rows="4" required placeholder="Contanos brevemente tu consulta" style="border: 1px solid #D9D3BE; border-radius: 12px; padding: 13px 15px; font-size: 16px; background: var(--papel); font-family: 'Poppins', sans-serif; color: #2E2B15; resize: none;"></textarea>
       </div>
 
       <button type="submit" class="boton" style="font-family: var(--sans); cursor: pointer; width: 100%;">Enviar mensaje</button>
