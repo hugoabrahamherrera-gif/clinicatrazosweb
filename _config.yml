@@ -2,6 +2,7 @@
 # publiquen los archivos internos del repo (borradores, plantillas, notas, código).
 exclude:
   - README.md
+  - CLAUDE.md
   - LANZAMIENTO.md
   - build.py
   - content.json
