@@ -10,7 +10,7 @@ Genera el sitio completo de Clínica Trazos (multi-página, con SEO) a partir de
 
 Salida (lo que publica GitHub Pages):
   index.html, <slug>/index.html, blog/index.html, blog/<slug>/index.html,
-  404.html, sitemap.xml, robots.txt, .well-known/security.txt
+  404.html, sitemap.xml, robots.txt, llms.txt, .well-known/security.txt
 
 Uso:
   python3 build.py             genera el sitio
@@ -89,6 +89,36 @@ def security_txt(sitio_url):
     vence = (dt.datetime.now(dt.timezone.utc) + dt.timedelta(days=365)).strftime("%Y-%m-%dT00:00:00Z")
     return (f"Contact: mailto:clinicatrazos@gmail.com\nExpires: {vence}\n"
             f"Preferred-Languages: es, pt\nCanonical: {sitio_url}/.well-known/security.txt\n")
+
+
+def llms_txt(c, sitio_url, paginas):
+    ct = c["contacto"]
+    por_slug = {p["slug"]: p for p in paginas}
+    def item(slug):
+        p = por_slug[slug]
+        nombre = p["title"].replace(" | Clínica Trazos", "")
+        return f"- [{nombre}]({sitio_url}/{slug}/): {p['description']}"
+    convenios = [x["label"] for x in c["convenios"]["items"]]
+    zona = [z for z in ct.get("zona_de_atencion", []) if z != ct["ciudad"]]
+    lineas = [
+        f"# {c['site_title']}", "",
+        f"> {c['meta_description']}", "",
+        "## Datos",
+        f"- Dirección: {ct['direccion']}",
+        f"- Teléfono y WhatsApp: {ct['telefono']}",
+        f"- Correo: {ct['email']}",
+        "- Horario: " + " y ".join(t if i == 0 else t[:1].lower() + t[1:] for i, t in enumerate(ct["horario"].split(" · "))),
+        f"- Convenios: {', '.join(convenios[:-1])} y {convenios[-1]}",
+        f"- También atiende a familias de {', '.join(zona[:-1])} y {zona[-1]}",
+        "- Entrevista inicial sin costo en Fonoaudiología, Psicomotricidad, Psicopedagogía y Psicología",
+        "- Consultas online: Psicología y Nutrición, en forma particular",
+        "- Inscripciones 2027 abiertas", "",
+        "## Especialidades",
+        *[item(s["pagina"]) for s in c["servicios"]["items"]], "",
+        "## Más información",
+        *[item(slug) for slug in ("convenios", "talleres-de-verano", "contacto") if slug in por_slug],
+    ]
+    return "\n".join(lineas) + "\n"
 
 
 def es_dato_pendiente(valor):
@@ -778,6 +808,7 @@ def main():
     archivos["sitemap.xml"] = f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n{urls}\n</urlset>\n'
     archivos["robots.txt"] = f"User-agent: *\nAllow: /\nDisallow: {base}/contenido/\nDisallow: {base}/plantillas/\nDisallow: {base}/mockup/\n\nSitemap: {sitio_url}/sitemap.xml\n"
     archivos[".well-known/security.txt"] = security_txt(sitio_url)
+    archivos["llms.txt"] = llms_txt(c, sitio_url, cargar_md(PAGINAS_DIR))
 
     # ---- Escribir (borrando primero lo generado en el build anterior)
     previas = json.loads(GENERADAS_REGISTRO.read_text()) if GENERADAS_REGISTRO.exists() else []
